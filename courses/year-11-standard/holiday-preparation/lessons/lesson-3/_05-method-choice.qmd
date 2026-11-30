@@ -11,35 +11,27 @@ $3(x-2)+12=-27$
 
 ::: {.fragment}
 
-[Expand the bracket.]{.annotation}
-
-$3x-6+12=-27$
+$3x-6+12=-27$ [Expand the bracket.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Collect like terms.]{.annotation}
-
-$3x+6=-27$
+$3x+6=-27$ [Collect like terms.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Subtract $6$ from both sides.]{.annotation}
-
-$3x=-33$
+$3x=-33$ [Subtract $6$ from both sides.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Divide both sides by $3$.]{.annotation}
-
-$\dfrac{3x}{3}=\dfrac{-33}{3}$
+$\dfrac{3x}{3}=\dfrac{-33}{3}$ [Divide both sides by $3$.]{.annotation}
 
 :::
 ::: {.fragment}
 
-$x=-11$
+$x=-11$ [Simplify the quotients.]{.annotation}
 
 :::
 :::::
@@ -53,30 +45,22 @@ $3(x-2)+12=-27$
 :::
 ::: {.fragment}
 
-[Divide the whole of each side.]{.annotation}
-
-$\dfrac{3(x-2)}{3}+\dfrac{12}{3}=\dfrac{-27}{3}$
+$\dfrac{3(x-2)}{3}+\dfrac{12}{3}=\dfrac{-27}{3}$ [Divide the whole of each side.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Simplify each quotient.]{.annotation}
-
-$(x-2)+4=-9$
+$(x-2)+4=-9$ [Simplify each quotient.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Collect like terms.]{.annotation}
-
-$x+2=-9$
+$x+2=-9$ [Collect like terms.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Subtract $2$ from both sides.]{.annotation}
-
-$x=-11$
+$x=-11$ [Subtract $2$ from both sides.]{.annotation}
 
 :::
 :::::

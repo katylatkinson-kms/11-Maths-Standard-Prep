@@ -11,30 +11,22 @@ $4(x+3)=2x+18$
 
 ::: {.fragment}
 
-[Expand the bracket.]{.annotation}
-
-$4x+12=2x+18$
+$4x+12=2x+18$ [Expand the bracket.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Subtract $2x$ from both sides.]{.annotation}
-
-$2x+12=18$
+$2x+12=18$ [Subtract $2x$ from both sides.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Subtract $12$ from both sides.]{.annotation}
-
-$2x=6$
+$2x=6$ [Subtract $12$ from both sides.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Divide both sides by $2$.]{.annotation}
-
-$\dfrac{2x}{2}=\dfrac{6}{2}\quad\Rightarrow\quad x=3$
+$\dfrac{2x}{2}=\dfrac{6}{2}\quad\Rightarrow\quad x=3$ [Divide both sides by $2$.]{.annotation}
 
 :::
 :::::
@@ -50,17 +42,31 @@ Solve on paper, choosing operations that keep both sides equal.
 :::
 ::: {.fragment}
 
-[Check your working]{.annotation}
+$7x+5=12x-15$ [Expand the right bracket.]{.annotation}
 
-$\begin{aligned}
-7x+5&=12x-15\\
-5&=5x-15\\
-20&=5x\\
-\dfrac{20}{5}&=\dfrac{5x}{5}\\
-x&=4
-\end{aligned}$
+:::
 
-Subtracting $7x$ keeps the remaining $x$-coefficient positive. Then add $15$ and divide by $5$.
+::: {.fragment}
+
+$5=5x-15$ [Subtract $7x$ from both sides to keep a positive coefficient.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$20=5x$ [Add 15 to both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\dfrac{20}{5}=\dfrac{5x}{5}$ [Divide both sides by 5.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$x=4$ [Simplify the quotients.]{.annotation}
 
 :::
 :::::

@@ -6,14 +6,36 @@ Try this on paper before selecting **Next**.
 
 ::: {.fragment}
 
-$72\div3.6=20$ m/s.
+$72\div3.6=20$ m/s [Match the speed to seconds.]{.annotation}
 
-Speed $\mathbf{v}=\mathbf{20}$ m/s; time $\mathsf{t}=\mathsf{0.75}$ s.
+:::
 
-$d=\mathbf{v}\mathsf{t}$
+::: {.fragment}
 
-$d=\mathbf{(20)}\mathsf{(0.75)}=15$ m.
+$\mathbf{v}=\mathbf{20}$ m/s, $\mathsf{t}=\mathsf{0.75}$ s [Match each given value to its letter.]{.annotation}
 
-Braking distance $=39-15=24$ m.
+:::
+
+::: {.fragment}
+
+$d=\mathbf{v}\mathsf{t}$ [Reaction distance equals speed times reaction time.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$d=\mathbf{(20)}\mathsf{(0.75)}$ [Match the speed and time to their letters.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$d=15$ m [Multiply metres per second by seconds.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$39-15=24$ m [Subtract the reaction distance from the stopping distance.]{.annotation}
 
 :::

@@ -14,7 +14,11 @@ CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 
 ::::
 
-**12 min:** Write and solve each equation. A trip costs 8 dollars plus 3 dollars per km. How far can you travel for 35 dollars? At what distance does this fare equal 2 dollars plus 5 dollars per km? **5 min:** Check both costs.
+1. **12 min:** Write an equation for a trip that costs 8 dollars plus 3 dollars per km and has a fare of 35 dollars.
+2. Solve for the distance.
+3. Write an equation for the distance at which this fare equals 2 dollars plus 5 dollars per km.
+4. Solve for that distance.
+5. **5 min:** Check both costs.
 
 ::: {.fragment}
 

@@ -11,30 +11,22 @@ $4(2x-3)=3(x+6)$
 
 ::: {.fragment}
 
-[Expand both brackets.]{.annotation}
-
-$8x-12=3x+18$
+$8x-12=3x+18$ [Expand both brackets.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Subtract $3x$ from both sides.]{.annotation}
-
-$5x-12=18$
+$5x-12=18$ [Subtract $3x$ from both sides.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Add $12$ to both sides.]{.annotation}
-
-$5x=30$
+$5x=30$ [Add $12$ to both sides.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Divide both sides by $5$.]{.annotation}
-
-$\dfrac{5x}{5}=\dfrac{30}{5}\quad\Rightarrow\quad x=6$
+$\dfrac{5x}{5}=\dfrac{30}{5}\quad\Rightarrow\quad x=6$ [Divide both sides by $5$.]{.annotation}
 
 :::
 :::::
@@ -51,17 +43,31 @@ $2(5-3x)=3(2x+7)$
 :::
 ::: {.fragment}
 
-[Check your working]{.annotation}
+$10-6x=6x+21$ [Expand both brackets.]{.annotation}
 
-$\begin{aligned}
-10-6x&=6x+21\\
-10&=12x+21\\
--11&=12x\\
-\dfrac{-11}{12}&=\dfrac{12x}{12}\\
-x&=-\dfrac{11}{12}
-\end{aligned}$
+:::
 
-Adding $6x$ to both sides gathers the unknown terms on the right. Then subtract $21$ and divide by $12$.
+::: {.fragment}
+
+$10=12x+21$ [Add $6x$ to both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$-11=12x$ [Subtract 21 from both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\dfrac{-11}{12}=\dfrac{12x}{12}$ [Divide both sides by 12.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$x=-\dfrac{11}{12}$ [Write the exact solution.]{.annotation}
 
 :::
 :::::

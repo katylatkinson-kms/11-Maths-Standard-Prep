@@ -14,7 +14,12 @@ CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 
 ::::
 
-**5 min:** An object travels at 18 km/h for 4 s, then another 7 m. Find each distance and the total. **5 min:** Check units and correct errors.
+**5 min:** An object travels at 18 km/h for 4 s, then another 7 m.
+
+1. Find each distance in metres.
+2. Find the total distance.
+3. **5 min:** Check the units.
+4. Correct any errors.
 
 ::: {.fragment}
 

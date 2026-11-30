@@ -1,6 +1,9 @@
 ## Choose the expansion (1) {#check-one}
 
-Expand $(3x-4)^2$. Identify the pattern on paper, then choose the matching expansion.
+Expand $(3x-4)^2$.
+
+1. Identify the pattern on paper.
+2. Choose the matching expansion.
 
 <div class="index-check" role="group" aria-label="Choose the expanded expression">
 

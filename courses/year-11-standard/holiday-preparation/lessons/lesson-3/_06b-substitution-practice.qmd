@@ -3,8 +3,9 @@
 Check your solution $x=4$ in $7x+5=3(4x-5)$.
 
 1. Write the original LHS and RHS separately.
-2. Replace every $x$ with $(4)$, then calculate each side.
-3. Finish with $\mathrm{LHS}=\mathrm{RHS}$ or $\mathrm{LHS}\ne\mathrm{RHS}$.
+2. Replace every $x$ with $(4)$.
+3. Calculate each side separately.
+4. Finish with $\mathrm{LHS}=\mathrm{RHS}$ or $\mathrm{LHS}\ne\mathrm{RHS}$.
 
 Select Next when you are ready to compare your working.
 
@@ -14,12 +15,25 @@ Select Next when you are ready to compare your working.
 
 <h3>Left-hand side</h3>
 
-$\begin{aligned}
-\mathrm{LHS}&=7\mathbf{x}+5\\
-&=7\mathbf{(4)}+5\\
-&=28+5\\
-&=33
-\end{aligned}$
+$\mathrm{LHS}=7\mathbf{x}+5$ [Write the original expression.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$=7\mathbf{(4)}+5$ [Replace every blue letter with its bracketed value.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$=28+5$ [Multiply first.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$=33$ [Add the remaining terms.]{.annotation}
 
 :::
 :::::
@@ -28,12 +42,31 @@ $\begin{aligned}
 
 <h3>Right-hand side</h3>
 
-$\begin{aligned}
-\mathrm{RHS}&=3(4\mathbf{x}-5)\\
-&=3\bigl(4\mathbf{(4)}-5\bigr)\\
-&=3(16-5)\\
-&=33
-\end{aligned}$
+$\mathrm{RHS}=3(4\mathbf{x}-5)$ [Write the original expression.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$=3\bigl(4\mathbf{(4)}-5\bigr)$ [Replace every blue letter with its bracketed value.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$=3(16-5)$ [Multiply first.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$=3(11)$ [Evaluate the bracket.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$=33$ [Multiply by 3.]{.annotation}
 
 :::
 :::::

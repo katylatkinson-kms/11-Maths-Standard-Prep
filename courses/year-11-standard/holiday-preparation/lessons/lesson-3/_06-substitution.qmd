@@ -13,22 +13,28 @@ $\mathrm{LHS}=5\mathbf{x}-2(\mathbf{x}-3)$
 
 ::: {.fragment}
 
-$\phantom{\mathrm{LHS}}=5\mathbf{(2)}-2\bigl(\mathbf{(2)}-3\bigr)$
+$\phantom{\mathrm{LHS}}=5\mathbf{(2)}-2\bigl(\mathbf{(2)}-3\bigr)$ [Replace both occurrences of $x$.]{.annotation}
 
 :::
 ::: {.fragment}
 
-$\phantom{\mathrm{LHS}}=10-2(-1)$
+$\phantom{\mathrm{LHS}}=5(2)-2(-1)$ [Evaluate the bracket.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=10-2(-1)$ [Multiply 5 by 2.]{.annotation}
 
 :::
 ::: {.fragment}
 
-$\phantom{\mathrm{LHS}}=10+2$
+$\phantom{\mathrm{LHS}}=10+2$ [Subtracting a negative adds its opposite.]{.annotation}
 
 :::
 ::: {.fragment}
 
-$\phantom{\mathrm{LHS}}=12$
+$\phantom{\mathrm{LHS}}=12$ [Add.]{.annotation}
 
 :::
 :::::
@@ -42,12 +48,12 @@ $\mathrm{RHS}=\mathbf{x}+10$
 :::
 ::: {.fragment}
 
-$\phantom{\mathrm{RHS}}=\mathbf{(2)}+10$
+$\phantom{\mathrm{RHS}}=\mathbf{(2)}+10$ [Replace $x$ with 2.]{.annotation}
 
 :::
 ::: {.fragment}
 
-$\phantom{\mathrm{RHS}}=12$
+$\phantom{\mathrm{RHS}}=12$ [Add.]{.annotation}
 
 :::
 :::::

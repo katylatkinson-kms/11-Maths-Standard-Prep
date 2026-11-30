@@ -11,13 +11,25 @@ $(2x^3)^2$
 
 ::: {.fragment}
 
-$(2x^3)(2x^3)=4x^6$.
+$(2x^3)(2x^3)$ [Write the bracket twice.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$a^0=1$ for $a\ne0$. Each step down one index divides by the base, so $2^{-1}=\dfrac12$.
+$4x^6$ [Multiply like factors.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$a^0=1$ for $a\ne0$. [Dividing $a^1$ by $a$ takes the index down to zero.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$2^{-1}=\dfrac12$ [Take one more step down from $2^0=1$ by dividing by 2.]{.annotation}
 
 :::
 
@@ -34,7 +46,25 @@ Evaluate $(3y^2)^2$ when $y=2$.
 
 ::: {.fragment}
 
-$9y^4=9(16)=144$. Check directly: $(3\times4)^2=144$.
+$9y^4$ [Square each factor.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$9(2)^4$ [Substitute 2 for $y$.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$9(16)=144$ [Evaluate the power first.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$(3\times4)^2=144$ [Check in the original expression.]{.annotation}
 
 :::
 

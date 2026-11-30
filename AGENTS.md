@@ -255,6 +255,12 @@ Keep generated output out of version control when the workflow builds it.
 Commit completed source changes and clearly distinguish between
 changes saved to GitHub and changes published to the live website.
 
+## Checking the final reveal
+
+1. Keep the whole paper task in one visible block. Number the actions in order and put one action on each line. Use bullets for independent reminders.
+2. Reveal one mathematical decision per click. Place its reason on the same line or immediately beside the expression. Keep earlier lines and the completed model available beside the paper attempt.
+3. At laptop and tablet sizes, reveal every step and open each feedback state. Scroll to the bottom of long working and back to the start. Check that new working comes into view and that Back and Next stay visible throughout.
+
 ## Saving changes to GitHub
 
 Work directly on the `main` branch.

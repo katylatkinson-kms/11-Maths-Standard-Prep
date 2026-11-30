@@ -1,6 +1,7 @@
 ## Expand, then collect {#two-single-brackets}
 
-Expand each bracket with its own multiplier. Then collect like terms.
+1. Expand each bracket with its own multiplier.
+2. Collect like terms.
 
 :::::: {.example-pair}
 
@@ -12,17 +13,25 @@ $2(x+4)+3(x-2)$
 
 ::: {.fragment}
 
-[Distribute $2$ and $+3$.]{.annotation}
-
-$=2x+8+3x-6$
+$=2x+8+3(x-2)$ [Expand the first bracket.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-[Collect the terms in $x$, then the constants.]{.annotation}
+$=2x+8+3x-6$ [Distribute $+3$ to the second bracket.]{.annotation}
 
-$=5x+2$
+:::
+
+::: {.fragment}
+
+$=5x+8-6$ [Collect the terms in $x$.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$=5x+2$ [Collect the constants.]{.annotation}
 
 :::
 
@@ -36,19 +45,27 @@ $=5x+2$
 
 $2(x+4)-3(x-2)$
 
-What is multiplying the second bracket? Expand on paper.
+1. Identify the multiplier of the second bracket.
+2. Expand on paper.
+3. Collect like terms.
 
 :::
 
 ::: {.fragment}
 
-[Check your working]{.annotation}
+$-3$ [Keep the minus sign with the second multiplier.]{.annotation}
 
-The second multiplier is $-3$.
+:::
 
-$=2x+8-3x+6$
+::: {.fragment}
 
-$=-x+14$
+$=2x+8-3x+6$ [Distribute both multipliers.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$=-x+14$ [Collect like terms.]{.annotation}
 
 :::
 

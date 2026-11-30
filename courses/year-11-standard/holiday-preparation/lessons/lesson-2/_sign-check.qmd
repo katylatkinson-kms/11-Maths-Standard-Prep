@@ -1,6 +1,9 @@
 ## Check the signs
 
-Expand $-4(2-x)$. Work on paper, then select an answer.
+Expand $-4(2-x)$.
+
+1. Work it out on paper.
+2. Select your answer.
 
 <div class="index-check" role="group" aria-label="Choose your answer">
 

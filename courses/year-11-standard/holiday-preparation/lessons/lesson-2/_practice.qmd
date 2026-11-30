@@ -14,7 +14,9 @@ CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 
 ::::
 
-**10 min:** Expand $4(2x-3)-3(x+1)$ and $5-2(3x-4)+x$. Check each at $x=-2$. **5 min:** Correct errors.
+1. **10 min:** Expand $4(2x-3)-3(x+1)$ and $5-2(3x-4)+x$.
+2. Check each at $x=-2$.
+3. **5 min:** Correct errors.
 
 ::: {.fragment}
 

@@ -11,14 +11,12 @@ $\dfrac{3x-1}{4}=\dfrac{x+5}{6}$
 
 ::: {.fragment}
 
-$12\left(\dfrac{3x-1}{4}\right)=12\left(\dfrac{x+5}{6}\right)$
+$12\left(\dfrac{3x-1}{4}\right)=12\left(\dfrac{x+5}{6}\right)$ [Multiply both sides by the LCD.]{.annotation}
 
 :::
 ::: {.fragment}
 
-$3(3x-1)=2(x+5)$
-
-[Since $12\div4=3$ and $12\div6=2$.]{.annotation}
+$3(3x-1)=2(x+5)$ [Since $12\div4=3$ and $12\div6=2$.]{.annotation}
 
 :::
 ::: {.fragment}
@@ -52,22 +50,37 @@ A fractional answer is valid. Leave it exact.
 $\dfrac{x+2}{3}+\dfrac{x-1}{6}=4$
 
 1. Find the LCD.
-2. Multiply every term by it and solve on paper.
+2. Multiply every term by it.
+3. Solve on paper.
 
 :::
 ::: {.fragment}
 
-[Check your working: the LCD is $6$.]{.annotation}
+$2(x+2)+(x-1)=24$ [Multiply every term by the LCD, 6.]{.annotation}
 
-$\begin{aligned}
-2(x+2)+(x-1)&=24\\
-2x+4+x-1&=24\\
-3x+3&=24\\
-3x&=21\\
-x&=7
-\end{aligned}$
+:::
 
-Both fractions can be on the same side. Multiplying by $6$ clears both denominators and changes $4$ to $24$.
+::: {.fragment}
+
+$2x+4+x-1=24$ [Expand both brackets.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$3x+3=24$ [Collect like terms.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$3x=21$ [Subtract 3 from both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$x=7$ [Divide both sides by 3.]{.annotation}
 
 :::
 :::::

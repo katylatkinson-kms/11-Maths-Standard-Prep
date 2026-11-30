@@ -11,17 +11,31 @@ A driver travels at 20 m/s for 1.5 s before braking, then travels 18 m while bra
 
 ::: {.fragment}
 
-Speed $\mathbf{v}=\mathbf{20}$ m/s; time $\mathsf{t}=\mathsf{1.5}$ s.
-
-$d=\mathbf{v}\mathsf{t}$
-
-$d=\mathbf{(20)}\mathsf{(1.5)}=30$ m.
+$\mathbf{v}=\mathbf{20}$ m/s, $\mathsf{t}=\mathsf{1.5}$ s [Match each given value to its letter.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-From noticing the hazard until stopping: $30+18=48$ m.
+$d=\mathbf{v}\mathsf{t}$ [Reaction distance equals speed times reaction time.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$d=\mathbf{(20)}\mathsf{(1.5)}$ [Match the speed and time to their letters.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$d=30$ m [Multiply metres per second by seconds.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$30+18=48$ m [Add the braking distance to the reaction distance.]{.annotation}
 
 :::
 
@@ -38,7 +52,7 @@ A cyclist travels 8 m before braking and stops 5 m farther on. What is the total
 
 ::: {.fragment}
 
-$8+5=13$ m. The 5 m measures only the second part.
+$8+5=13$ m [The 5 m measures only the braking distance.]{.annotation}
 
 :::
 

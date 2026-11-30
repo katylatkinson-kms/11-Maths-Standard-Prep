@@ -4,7 +4,11 @@ We are learning to expand single brackets and collect like terms.
 
 I can distribute a signed multiplier to every term and simplify.
 
-Recall: multiply the term outside the bracket by each term inside. Keep each sign with its term. Try the example on paper before selecting **Next**.
+- The outside multiplier applies to every term inside the bracket.
+- Each sign stays with its term.
+
+1. Try the example on paper.
+2. Select **Next** to compare.
 
 :::::: {.example-pair}
 
@@ -16,17 +20,13 @@ $3x(2x-5)$
 
 ::: {.fragment}
 
-[Multiply both terms by $3x$.]{.annotation}
-
-$=(3x)(2x)+(3x)(-5)$
+$=(3x)(2x)+(3x)(-5)$ [Multiply both terms by $3x$.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-[Multiply the coefficients and the variables.]{.annotation}
-
-$=6x^2-15x$
+$=6x^2-15x$ [Multiply the coefficients and the variables.]{.annotation}
 
 :::
 
@@ -40,19 +40,20 @@ $=6x^2-15x$
 
 $-3x(2x-5)$
 
-Predict the sign of each product, then expand on paper.
+1. Predict the sign of each product.
+2. Expand on paper.
 
 :::
 
 ::: {.fragment}
 
-[Check your working]{.annotation}
+$=(-3x)(2x)+(-3x)(-5)$ [Distribute the negative multiplier.]{.annotation}
 
-$=(-3x)(2x)+(-3x)(-5)$
+:::
 
-$=-6x^2+15x$
+::: {.fragment}
 
-The second product is positive because both factors are negative.
+$=-6x^2+15x$ [The second product is positive because both factors are negative.]{.annotation}
 
 :::
 

@@ -1,6 +1,7 @@
 ## Ready to practise? {#readiness .fraction-lesson}
 
-Solve $\dfrac{x+3}{2}-\dfrac{x-1}{4}=2$ **on paper**, then select your answer.
+1. Solve $\dfrac{x+3}{2}-\dfrac{x-1}{4}=2$ on paper.
+2. Select your answer.
 
 <div class="index-check" role="group" aria-label="Choose the solution of the equation with fractions">
 

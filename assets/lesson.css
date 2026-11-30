@@ -64,3 +64,17 @@
 
 .formula-inputs math [mathvariant="bold"] { color: #0057a8; }
 .formula-inputs math [mathvariant="sans-serif"] { color: #82346e; }
+
+/* Keep long working inside the slide area above the fixed lesson controls. */
+@media screen {
+  .reveal-viewport:not(.print-pdf) .reveal { touch-action: pan-x pan-y pinch-zoom; }
+  .reveal-viewport:not(.print-pdf) .reveal .slides section.slide {
+    box-sizing: border-box;
+    max-height: 100%;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+.reveal .slides li > p { margin: 0; }
+.reveal .slides .example-pair ol { margin-block: .18em; }

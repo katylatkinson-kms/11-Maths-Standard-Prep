@@ -1,6 +1,9 @@
 ## Find the increased price
 
-Start again at 60 dollars. Which multiplier gives the price after an 8% increase? Work on paper, then select an answer.
+Start again at 60 dollars. Which multiplier gives the price after an 8% increase?
+
+1. Work it out on paper.
+2. Select your answer.
 
 <div class="index-check" role="group" aria-label="Choose your answer">
 

@@ -6,10 +6,15 @@
 
 **I can** choose a common multiplier, apply it to every term, solve the resulting equation and check my answer by substitution.
 
-- Multiply both sides by the **same non-zero number** to preserve the solutions.
-- Choose the **lowest common denominator (LCD)**. For 4 and 6, the first shared multiple is 12, so multiply every term by 12.
-- Multiply **every term**, including whole-number terms. A fraction bar groups the entire numerator.
+1. Choose the lowest common denominator (LCD). For 4 and 6, the first shared multiple is 12.
+2. Multiply every term on both sides by the LCD, including whole-number terms.
+3. Expand the brackets.
+4. Collect like terms.
+5. Isolate the unknown.
 
-Then use Lesson 3's methods: expand brackets, collect like terms and isolate the unknown. This lesson uses numerical denominators.
+- Multiplying both sides by the same non-zero number preserves the solutions.
+- A fraction bar groups the entire numerator. This lesson uses numerical denominators.
 
-Have paper ready. Use **Next** to reveal each step, then attempt each **Your turn** before revealing its solution.
+1. Select **Next** to reveal each worked step.
+2. Attempt **Your turn** on paper.
+3. Select **Next** to compare your working.

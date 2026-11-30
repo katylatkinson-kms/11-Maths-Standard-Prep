@@ -9,13 +9,37 @@ Two printers charge a setup fee plus a price per poster. A charges 10 dollars pl
 
 ::: {.fragment}
 
-Let $p$ count posters. The totals in dollars are $10+2p$ and $4+3p$. Equal costs give $10+2p=4+3p$.
+Let $p$ be the number of posters. [Both quotes use the same order size.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-Subtract $2p$, then subtract 4. This gives $p=6$. Both quotes are 22 dollars.
+$10+2p$ and $4+3p$ [Add each setup fee to its printing charge.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$10+2p=4+3p$ [Set the quotes equal.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$10=4+p$ [Subtract $2p$ from both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$p=6$ [Subtract 4 from both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$10+2(6)=4+3(6)=22$ [Both quotes are 22 dollars for six posters.]{.annotation}
 
 :::
 
@@ -32,7 +56,25 @@ A printer charges 7 dollars plus 2 per poster. A job costs 25 dollars. How many 
 
 ::: {.fragment}
 
-$7+2p=25$, so $2p=18$ and $p=9$. Check: $7+2(9)=25$.
+$7+2p=25$ [Set the total charge equal to 25 dollars.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$2p=18$ [Subtract the setup fee.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$p=9$ [Divide by the cost per poster.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$7+2(9)=25$ [Check the original charge.]{.annotation}
 
 :::
 

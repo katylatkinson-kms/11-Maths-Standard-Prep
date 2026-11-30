@@ -11,13 +11,19 @@ Convert 72 km/h to m/s.
 
 ::: {.fragment}
 
-72 km in one hour means 72 000 m in 3600 s.
+$72$ km $=72\,000$ m [Convert the distance to metres.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$\dfrac{72\,000}{3600}=20$ m/s. In general multiply by $\dfrac{1000}{3600}$, or divide by 3.6.
+$1$ h $=3600$ s [Convert the time to seconds.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\dfrac{72\,000}{3600}=20$ m/s [Divide distance by time. In general multiply km/h by $\dfrac{1000}{3600}$, or divide by 3.6.]{.annotation}
 
 :::
 
@@ -28,19 +34,38 @@ $\dfrac{72\,000}{3600}=20$ m/s. In general multiply by $\dfrac{1000}{3600}$, or 
 
 <h3>Your turn</h3>
 
-Convert 36 km/h to m/s. How far does the cyclist travel in 0.8 s at this speed?
+1. Convert 36 km/h to m/s.
+2. Find how far the cyclist travels in 0.8 s.
 
 :::
 
 ::: {.fragment}
 
-$36\div3.6=10$ m/s.
+$36\div3.6=10$ m/s [Convert the speed before using seconds.]{.annotation}
 
-Speed $\mathbf{v}=\mathbf{10}$ m/s; time $\mathsf{t}=\mathsf{0.8}$ s.
+:::
 
-$d=\mathbf{v}\mathsf{t}$
+::: {.fragment}
 
-$d=\mathbf{(10)}\mathsf{(0.8)}=8$ m.
+$\mathbf{v}=\mathbf{10}$ m/s, $\mathsf{t}=\mathsf{0.8}$ s [Match each given value to its letter.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$d=\mathbf{v}\mathsf{t}$ [Distance equals speed times time.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$d=\mathbf{(10)}\mathsf{(0.8)}$ [Match the speed and time to their letters.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$d=8$ m [Multiply metres per second by seconds.]{.annotation}
 
 :::
 

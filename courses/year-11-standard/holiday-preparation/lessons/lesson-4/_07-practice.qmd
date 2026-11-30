@@ -14,7 +14,14 @@ CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 
 ::::
 
-**15 min:** Use $A=\dfrac{h(a+b)}2$. (a) Find $A$ for $h=5$, $a=8$, $b=12$. (b) Find $h$ for $A=72$, $a=7$, $b=9$. (c) Find $b$ for $A=54$, $h=6$, $a=5$. Lengths are in cm. **5 min:** Check your results and correct the first incorrect step. Select **Next** to compare.
+**15 min:** Use $A=\dfrac{h(a+b)}2$. Lengths are in cm.
+
+1. Find $A$ for $h=5$, $a=8$, $b=12$.
+2. Find $h$ for $A=72$, $a=7$, $b=9$.
+3. Find $b$ for $A=54$, $h=6$, $a=5$.
+4. **5 min:** Check your results.
+5. Correct the first incorrect step.
+6. Select **Next** to compare.
 
 ::: {.fragment}
 

@@ -11,37 +11,27 @@ $5x-2(x+3)=x+10$
 
 ::: {.fragment}
 
-[Multiply both terms by $-2$.]{.annotation}
-
-$5x-2x-6=x+10$
+$5x-2x-6=x+10$ [Multiply both terms by $-2$.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Collect like terms on the left.]{.annotation}
-
-$3x-6=x+10$
+$3x-6=x+10$ [Collect like terms on the left.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Subtract $x$ from both sides.]{.annotation}
-
-$2x-6=10$
+$2x-6=10$ [Subtract $x$ from both sides.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Add $6$ to both sides.]{.annotation}
-
-$2x=16$
+$2x=16$ [Add $6$ to both sides.]{.annotation}
 
 :::
 ::: {.fragment}
 
-[Divide both sides by $2$.]{.annotation}
-
-$\dfrac{2x}{2}=\dfrac{16}{2}\quad\Rightarrow\quad x=8$
+$\dfrac{2x}{2}=\dfrac{16}{2}\quad\Rightarrow\quad x=8$ [Divide both sides by $2$.]{.annotation}
 
 :::
 :::::
@@ -52,22 +42,37 @@ $\dfrac{2x}{2}=\dfrac{16}{2}\quad\Rightarrow\quad x=8$
 
 $2x+7=8-3(2x-5)$
 
-Solve on paper, showing your expansion and each solving step.
+1. Expand the bracket on paper.
+2. Solve the equation, showing each step.
 
 :::
 ::: {.fragment}
 
-[Check your working]{.annotation}
+$2x+7=8-6x+15$ [Distribute $-3$ and keep the separate 8.]{.annotation}
 
-$\begin{aligned}
-2x+7&=8-6x+15\\
-2x+7&=23-6x\\
-8x+7&=23\\
-8x&=16\\
-x&=2
-\end{aligned}$
+:::
 
-The $8$ stays outside the expansion: $-3(2x-5)=-6x+15$. Add $6x$ to both sides before isolating $x$.
+::: {.fragment}
+
+$2x+7=23-6x$ [Collect the constants.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$8x+7=23$ [Add $6x$ to both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$8x=16$ [Subtract 7 from both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$x=2$ [Divide both sides by 8.]{.annotation}
 
 :::
 :::::

@@ -13,17 +13,17 @@ $\mathrm{LHS}=\dfrac{3\mathbf{x}-2}{4}$
 
 ::: {.fragment}
 
-$\phantom{\mathrm{LHS}}=\dfrac{3\mathbf{(4)}-2}{4}$
+$\phantom{\mathrm{LHS}}=\dfrac{3\mathbf{(4)}-2}{4}$ [Replace $x$ with 4.]{.annotation}
 
 :::
 ::: {.fragment}
 
-$\phantom{\mathrm{LHS}}=\dfrac{12-2}{4}$
+$\phantom{\mathrm{LHS}}=\dfrac{12-2}{4}$ [Multiply in the numerator.]{.annotation}
 
 :::
 ::: {.fragment}
 
-$\phantom{\mathrm{LHS}}=\dfrac{5}{2}$
+$\phantom{\mathrm{LHS}}=\dfrac{5}{2}$ [Simplify the fraction.]{.annotation}
 
 :::
 :::::
@@ -37,17 +37,17 @@ $\mathrm{RHS}=3-\dfrac{\mathbf{x}-1}{6}$
 :::
 ::: {.fragment}
 
-$\phantom{\mathrm{RHS}}=3-\dfrac{\mathbf{(4)}-1}{6}$
+$\phantom{\mathrm{RHS}}=3-\dfrac{\mathbf{(4)}-1}{6}$ [Replace $x$ with 4.]{.annotation}
 
 :::
 ::: {.fragment}
 
-$\phantom{\mathrm{RHS}}=3-\dfrac{3}{6}$
+$\phantom{\mathrm{RHS}}=3-\dfrac{3}{6}$ [Subtract in the numerator.]{.annotation}
 
 :::
 ::: {.fragment}
 
-$\phantom{\mathrm{RHS}}=\dfrac{5}{2}$
+$\phantom{\mathrm{RHS}}=\dfrac{5}{2}$ [Subtract one half from 3.]{.annotation}
 
 :::
 :::::

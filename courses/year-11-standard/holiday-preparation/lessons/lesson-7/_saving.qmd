@@ -1,6 +1,9 @@
 ## Find the saving
 
-A bag costs 60 dollars. Which multiplier gives the amount saved in an 8% sale? Work on paper, then select an answer.
+A bag costs 60 dollars. Which multiplier gives the amount saved in an 8% sale?
+
+1. Work it out on paper.
+2. Select your answer.
 
 <div class="index-check" role="group" aria-label="Choose your answer">
 

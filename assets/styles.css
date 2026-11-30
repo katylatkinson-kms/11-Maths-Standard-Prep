@@ -242,10 +242,12 @@ button:focus-visible {
 .study-month th, .study-month td { padding: .65rem .8rem; border: 1px solid var(--prep-line); }
 .study-month thead th { background: var(--prep-teal); color: white; text-align: left; font-weight: 600; }
 .study-month tbody td { height: 8.8rem; vertical-align: top; }
+.study-month tbody td:has([data-study-day]:checked) { background-color: #e1f2e5; }
 .study-month time { font-weight: 650; line-height: 1.75rem; font-variant-numeric: tabular-nums; }
 .study-date { display: flex; justify-content: space-between; align-items: center; }
-.study-date label { display: grid; place-items: center; width: 1.75rem; height: 1.75rem; cursor: pointer; }
-.study-date input { width: 1.05rem; height: 1.05rem; margin: 0; accent-color: var(--prep-teal); cursor: pointer; }
+.study-date label { display: inline-flex; align-items: center; gap: .3rem; min-height: 1.75rem;
+  font-size: .85rem; color: var(--prep-muted); cursor: pointer; }
+.study-date input { width: 1.05rem; height: 1.05rem; margin: 0; accent-color: #246640; cursor: pointer; }
 .study-month a { display: block; margin-top: .5rem; line-height: 1.3; text-decoration: none; }
 .study-month a:hover, .study-month a:focus-visible { text-decoration: underline; }
 .study-month a span { display: block; margin-bottom: .12rem; font-size: .85rem; color: var(--prep-muted); }

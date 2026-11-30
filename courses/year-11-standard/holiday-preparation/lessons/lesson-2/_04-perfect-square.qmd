@@ -12,25 +12,19 @@ $(2x+5)^2$
 
 ::: {.fragment}
 
-[Identify the two terms.]{.annotation}
-
-$a=2x$, $b=5$
+$a=2x$, $b=5$ [Identify the two terms.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-[Substitute into the identity.]{.annotation}
-
-$(2x+5)^2=(2x)^2+2(2x)(5)+5^2$
+$(2x+5)^2=(2x)^2+2(2x)(5)+5^2$ [Substitute into the identity.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-[The two FOIL cross products give $10x+10x$.]{.annotation}
-
-$=4x^2+20x+25$
+$=4x^2+20x+25$ [The two FOIL cross products give $10x+10x$.]{.annotation}
 
 :::
 
@@ -44,21 +38,26 @@ $=4x^2+20x+25$
 
 $(2x-5)^2$
 
-Use the same identity. What value of $b$ gives the minus sign? Expand on paper.
+1. Identify the signed value of $b$.
+2. Expand using the same identity.
 
 :::
 
 ::: {.fragment}
 
-[Check your working]{.annotation}
+$a=2x$, $b=-5$ [Keep the sign with the second term.]{.annotation}
 
-$a=2x$, $b=-5$
+:::
 
-$=(2x)^2+2(2x)(-5)+(-5)^2$
+::: {.fragment}
 
-$=4x^2-20x+25$
+$=(2x)^2+2(2x)(-5)+(-5)^2$ [Substitute both terms in the identity.]{.annotation}
 
-Squaring $-5$ gives $+25$.
+:::
+
+::: {.fragment}
+
+$=4x^2-20x+25$ [Square the outside terms and evaluate the middle product. Squaring $-5$ gives $+25$.]{.annotation}
 
 :::
 

@@ -37,29 +37,29 @@ Plan for seven one-hour sessions on 13, 15, 18, 19, 20, 22 and 25 January, from 
 <tr>
 <td><time datetime="2027-01-11">11</time></td>
 <td><time datetime="2027-01-12">12</time></td>
-<td><div class="study-date"><time datetime="2027-01-13">13</time><label title="Mark lesson 1 complete"><input type="checkbox" data-study-day="1" aria-label="Lesson 1 complete"></label></div>
+<td><div class="study-date"><time datetime="2027-01-13">13</time><label title="Mark lesson 1 complete"><input type="checkbox" data-study-day="1" aria-label="Done with lesson 1"> Done</label></div>
 <a href="courses/year-11-standard/holiday-preparation/lessons/lesson-1.html"><span>Lesson 1</span>Integer index laws</a></td>
 <td><time datetime="2027-01-14">14</time></td>
-<td><div class="study-date"><time datetime="2027-01-15">15</time><label title="Mark lesson 2 complete"><input type="checkbox" data-study-day="2" aria-label="Lesson 2 complete"></label></div>
+<td><div class="study-date"><time datetime="2027-01-15">15</time><label title="Mark lesson 2 complete"><input type="checkbox" data-study-day="2" aria-label="Done with lesson 2"> Done</label></div>
 <a href="courses/year-11-standard/holiday-preparation/lessons/lesson-2.html"><span>Lesson 2</span>Expanding brackets</a></td>
 <td><time datetime="2027-01-16">16</time></td>
 <td><time datetime="2027-01-17">17</time></td>
 </tr>
 <tr>
-<td><div class="study-date"><time datetime="2027-01-18">18</time><label title="Mark lesson 3 complete"><input type="checkbox" data-study-day="3" aria-label="Lesson 3 complete"></label></div>
+<td><div class="study-date"><time datetime="2027-01-18">18</time><label title="Mark lesson 3 complete"><input type="checkbox" data-study-day="3" aria-label="Done with lesson 3"> Done</label></div>
 <a href="courses/year-11-standard/holiday-preparation/lessons/lesson-3.html"><span>Lesson 3</span>Linear equations with brackets</a></td>
-<td><div class="study-date"><time datetime="2027-01-19">19</time><label title="Mark lesson 4 complete"><input type="checkbox" data-study-day="4" aria-label="Lesson 4 complete"></label></div>
+<td><div class="study-date"><time datetime="2027-01-19">19</time><label title="Mark lesson 4 complete"><input type="checkbox" data-study-day="4" aria-label="Done with lesson 4"> Done</label></div>
 <a href="courses/year-11-standard/holiday-preparation/lessons/lesson-4.html"><span>Lesson 4</span>Linear equations with fractions</a></td>
-<td><div class="study-date"><time datetime="2027-01-20">20</time><label title="Mark lesson 5 complete"><input type="checkbox" data-study-day="5" aria-label="Lesson 5 complete"></label></div>
+<td><div class="study-date"><time datetime="2027-01-20">20</time><label title="Mark lesson 5 complete"><input type="checkbox" data-study-day="5" aria-label="Done with lesson 5"> Done</label></div>
 <a href="courses/year-11-standard/holiday-preparation/lessons/lesson-5.html"><span>Lesson 5</span>Applying formulas</a></td>
 <td><time datetime="2027-01-21">21</time></td>
-<td><div class="study-date"><time datetime="2027-01-22">22</time><label title="Mark lesson 6 complete"><input type="checkbox" data-study-day="6" aria-label="Lesson 6 complete"></label></div>
+<td><div class="study-date"><time datetime="2027-01-22">22</time><label title="Mark lesson 6 complete"><input type="checkbox" data-study-day="6" aria-label="Done with lesson 6"> Done</label></div>
 <a href="courses/year-11-standard/holiday-preparation/lessons/lesson-6.html"><span>Lesson 6</span>Using percentages</a></td>
 <td><time datetime="2027-01-23">23</time></td>
 <td><time datetime="2027-01-24">24</time></td>
 </tr>
 <tr>
-<td><div class="study-date"><time datetime="2027-01-25">25</time><label title="Mark lesson 7 complete"><input type="checkbox" data-study-day="7" aria-label="Lesson 7 complete"></label></div>
+<td><div class="study-date"><time datetime="2027-01-25">25</time><label title="Mark lesson 7 complete"><input type="checkbox" data-study-day="7" aria-label="Done with lesson 7"> Done</label></div>
 <a href="courses/year-11-standard/holiday-preparation/lessons/lesson-7.html"><span>Lesson 7</span>Applying percentages</a></td>
 <td><time datetime="2027-01-26">26</time></td>
 <td><time datetime="2027-01-27">27</time></td>

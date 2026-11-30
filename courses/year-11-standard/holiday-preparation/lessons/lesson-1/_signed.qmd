@@ -11,13 +11,19 @@ $3t^2-1$ when $t=-2$
 
 ::: {.fragment}
 
-$3(-2)^2-1$ · square first.
+$3(-2)^2-1$ [Bracket the negative value.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$3(4)-1=11$. Compare $-2^2=-(2^2)=-4$.
+$3(4)-1$ [Square the whole bracket.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$12-1=11$ [Multiply before subtracting. Without brackets, $-2^2=-(2^2)=-4$.]{.annotation}
 
 :::
 
@@ -34,7 +40,19 @@ Find $5-u^3$ for $u=-2$.
 
 ::: {.fragment}
 
-$5-(-2)^3=5-(-8)=13$.
+$5-(-2)^3$ [Replace $u$ with $(-2)$.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$5-(-8)$ [Cube the negative number.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$5+8=13$ [Subtracting a negative adds its opposite.]{.annotation}
 
 :::
 

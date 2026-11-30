@@ -1,6 +1,9 @@
 ## Find the sale price
 
-For the same bag, which multiplier gives the price after the 8% discount? Work on paper, then select an answer.
+For the same bag, which multiplier gives the price after the 8% discount?
+
+1. Work it out on paper.
+2. Select your answer.
 
 <div class="index-check" role="group" aria-label="Choose your answer">
 

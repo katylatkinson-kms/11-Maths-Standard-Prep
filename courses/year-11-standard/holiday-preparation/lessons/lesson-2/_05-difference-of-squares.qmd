@@ -12,25 +12,19 @@ $(2x-5)(2x+5)$
 
 ::: {.fragment}
 
-[Identify the matching terms.]{.annotation}
-
-$a=2x$, $b=5$
+$a=2x$, $b=5$ [Identify the matching terms.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-[Square each term and subtract.]{.annotation}
-
-$=(2x)^2-5^2$
+$=(2x)^2-5^2$ [Square each term and subtract.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-[The FOIL cross products cancel: $10x-10x=0$.]{.annotation}
-
-$=4x^2-25$
+$=4x^2-25$ [The FOIL cross products cancel: $10x-10x=0$.]{.annotation}
 
 :::
 
@@ -44,19 +38,20 @@ $=4x^2-25$
 
 $(2x-7)(2x+7)$
 
-Predict which term in the answer will change, then expand on paper.
+1. Predict which term in the answer will change.
+2. Expand on paper.
 
 :::
 
 ::: {.fragment}
 
-[Check your working]{.annotation}
+$=(2x)^2-7^2$ [The opposite cross products cancel.]{.annotation}
 
-$=(2x)^2-7^2$
+:::
 
-$=4x^2-49$
+::: {.fragment}
 
-Only the constant changes.
+$=4x^2-49$ [Square each term. Only the constant changes.]{.annotation}
 
 :::
 

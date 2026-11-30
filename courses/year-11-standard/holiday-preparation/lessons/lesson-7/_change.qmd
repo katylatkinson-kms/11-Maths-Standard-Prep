@@ -11,13 +11,13 @@ A price drops from 80 to 64 dollars.
 
 ::: {.fragment}
 
-The decrease is $80-64=16$ dollars.
+$80-64=16$ dollars [Find the size of the decrease.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$\dfrac{16}{80}\times100=20\%$ decrease.
+$\dfrac{16}{80}\times100=20\%$ decrease [Compare with the starting price of 80 dollars.]{.annotation}
 
 :::
 
@@ -34,7 +34,13 @@ The price then rises from 64 to 80 dollars. Find the percentage increase.
 
 ::: {.fragment}
 
-The increase is still 16 dollars. The new starting price is 64 dollars, so $\dfrac{16}{64}\times100=25\%$.
+$80-64=16$ dollars [Find the size of the increase.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\dfrac{16}{64}\times100=25\%$ increase [The starting price is now 64 dollars.]{.annotation}
 
 :::
 

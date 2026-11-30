@@ -1,6 +1,9 @@
 ## Choose the calculation
 
-A library has 150 new books. Of these, 24 are mysteries. What percentage are mysteries? Work on paper, then select an answer.
+A library has 150 new books. Of these, 24 are mysteries. What percentage are mysteries?
+
+1. Work it out on paper.
+2. Select your answer.
 
 <div class="index-check" role="group" aria-label="Choose your answer">
 

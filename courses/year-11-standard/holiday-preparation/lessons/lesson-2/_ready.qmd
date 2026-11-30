@@ -1,11 +1,31 @@
 ## Expand and collect
 
-Simplify $3(2x-5)-2(x+4)$. Check your result using $x=2$.
+On paper:
 
-Try this on paper before selecting **Next**.
+1. Simplify $3(2x-5)-2(x+4)$.
+2. Check your result using $x=2$.
+3. Select **Next** to compare your working.
 
 ::: {.fragment}
 
-$6x-15-2x-8=4x-23$. At $x=2$, both expressions equal $-15$.
+$6x-15-2x-8$ [Distribute each signed multiplier.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$4x-23$ [Collect like terms.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$3(4-5)-2(2+4)=-15$ [Substitute 2 in the original.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$4(2)-23=-15$ [The simplified expression gives the same value.]{.annotation}
 
 :::

@@ -14,7 +14,11 @@ CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 
 ::::
 
-**10 min:** Find 8% of 250 g, 7.5% of 80 L and 35% of 240 students. Express 45 cm as a percentage of 1.5 m. **5 min:** Check your results and correct the first incorrect step. Select **Next** to compare.
+1. **10 min:** Find 8% of 250 g, 7.5% of 80 L and 35% of 240 students.
+2. Express 45 cm as a percentage of 1.5 m.
+3. **5 min:** Check your results.
+4. Correct the first incorrect step.
+5. Select **Next** to compare.
 
 ::: {.fragment}
 

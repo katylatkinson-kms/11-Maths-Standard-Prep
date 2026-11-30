@@ -1,6 +1,8 @@
 ## Find a percentage of a quantity
 
-Identify the whole. Multiply it by the percentage written as a decimal.
+1. Identify the whole.
+2. Write the percentage as a decimal.
+3. Multiply the whole by the decimal.
 
 :::::: {.example-pair}
 ::::: {.model}
@@ -11,13 +13,19 @@ Find 15% of 80 students.
 
 ::: {.fragment}
 
-$80$ students represents 100%.
+$80$ students represents 100%. [Identify the whole group.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$0.15\times80=12$ students.
+$15\div100=0.15$ [Write the percentage as a decimal.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$0.15\times80=12$ students [Multiply by the size of the group.]{.annotation}
 
 :::
 
@@ -34,7 +42,19 @@ Find 12.5% of 64 L.
 
 ::: {.fragment}
 
-$0.125\times64=8$ L. Check: 12.5% is one eighth.
+$12.5\div100=0.125$ [Convert to a decimal.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$0.125\times64=8$ L [Multiply by the whole quantity.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$64\div8=8$ L [Check using $12.5\%=\frac18$.]{.annotation}
 
 :::
 

@@ -1,11 +1,21 @@
 ## Try independently
 
-A group has 80 members. Of these, 14 cycle and 40% walk. What percentage cycle? How many walk?
+A group has 80 members. Of these, 14 cycle and 40% walk.
 
-Try this on paper before selecting **Next**.
+On paper:
+
+1. Find the percentage who cycle.
+2. Find how many members walk.
+3. Select **Next** to compare your working.
 
 ::: {.fragment}
 
-$\dfrac{14}{80}\times100=17.5\%$ cycle. $0.4\times80=32$ members walk.
+$\dfrac{14}{80}\times100=17.5\%$ [Compare the cyclists with the whole group.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$0.4\times80=32$ members [Multiply by the proportion who walk.]{.annotation}
 
 :::

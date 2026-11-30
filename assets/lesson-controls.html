@@ -22,6 +22,24 @@
     for (const event of ['slidechanged', 'fragmentshown', 'fragmenthidden']) {
       Reveal.on(event, updateNavigation);
     }
+    function prepareSlide(slide) {
+      slide.tabIndex = 0;
+      slide.scrollTop = 0;
+      slide.scrollLeft = 0;
+    }
+    prepareSlide(Reveal.getCurrentSlide());
+    Reveal.on('slidechanged', event => prepareSlide(event.currentSlide));
+    function showWorking(slide, working) {
+      if (slide.scrollHeight <= slide.clientHeight) return;
+      const frame = slide.getBoundingClientRect();
+      const target = working.getBoundingClientRect();
+      if (target.bottom > frame.bottom || target.top < frame.top) {
+        const distance = target.height > frame.height || target.top < frame.top
+          ? target.top - frame.top : target.bottom - frame.bottom;
+        slide.scrollTop += distance / Reveal.getScale();
+      }
+    }
+    Reveal.on('fragmentshown', event => showWorking(Reveal.getCurrentSlide(), event.fragment));
     updateNavigation();
     nav.hidden = false;
 
@@ -38,6 +56,8 @@
           message.hidden = message.dataset.result !== value;
         }
         reset.hidden = value === null;
+        const selected = [...feedback].find(message => !message.hidden);
+        if (selected) showWorking(slide, selected);
       }
       for (const option of options) {
         option.addEventListener('click', () => select(option.dataset.choice));

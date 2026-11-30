@@ -1,6 +1,8 @@
 ## Read the rule before calculating {.formula-inputs}
 
-Name the unknown and write the formula. Match each highlighted letter to its bracketed replacement.
+1. Identify the unknown.
+2. Write the formula.
+3. Match each highlighted letter to its bracketed replacement.
 
 :::::: {.example-pair}
 ::::: {.model}
@@ -11,13 +13,19 @@ Bike hire costs $C=8+4\mathbf{h}$ dollars for $h$ hours. Find the cost for 3 hou
 
 ::: {.fragment}
 
-$C=8+4\mathbf{(3)}$. The 8 is the fixed fee.
+$C=8+4\mathbf{(3)}$ [Replace the hours with 3. The fixed fee stays at 8.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$C=8+12=20$ dollars. Only the hourly charge is multiplied by 3.
+$C=8+12$ [Multiply the hourly charge by 3.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$C=20$ dollars [Add the fixed fee.]{.annotation}
 
 :::
 
@@ -34,7 +42,13 @@ A square garden bed has side $\mathbf{s}=\mathbf{2.5}$ m. Use $A=\mathbf{s}^2$ t
 
 ::: {.fragment}
 
-$A=\mathbf{(2.5)}^2=6.25$ m². Squaring a length gives square units.
+$A=\mathbf{(2.5)}^2$ [Replace the side length with 2.5.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$A=6.25$ m² [Squaring a length gives square units.]{.annotation}
 
 :::
 

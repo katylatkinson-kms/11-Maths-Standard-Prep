@@ -1,11 +1,21 @@
 ## Read a multiplier backwards
 
-A shop multiplies a price by 0.975. Is this an increase or decrease? By what percentage?
+A shop multiplies a price by 0.975.
 
-Try this on paper before selecting **Next**.
+On paper:
+
+1. Decide whether the price rises or falls.
+2. Find the percentage change.
+3. Select **Next** to compare your working.
 
 ::: {.fragment}
 
-The new price is 97.5% of the original. $100\%-97.5\%=2.5\%$, so this is a decrease of 2.5%.
+$0.975\times100=97.5\%$ [The new price is below 100% of the original.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$100\%-97.5\%=2.5\%$ [The missing percentage is the decrease.]{.annotation}
 
 :::

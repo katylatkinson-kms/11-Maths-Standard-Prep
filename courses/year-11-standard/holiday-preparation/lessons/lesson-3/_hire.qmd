@@ -1,11 +1,46 @@
 ## When do the hire prices match?
 
-Hire A charges \$12 plus \$4 per hour. Hire B charges \$6 plus \$7 per hour. Define an unknown, write an equation and find when the prices match.
+Hire A charges \$12 plus \$4 per hour. Hire B charges \$6 plus \$7 per hour.
 
-Try this on paper before selecting **Next**.
+On paper:
+
+1. Define an unknown.
+2. Write an equation for equal prices.
+3. Find when the prices match.
+4. Select **Next** to compare your working.
 
 ::: {.fragment}
 
-Let $h$ be the hours. $12+4h=6+7h$, so $6=3h$ and $h=2$. At 2 hours, A costs $12+8=20$ dollars and B costs $6+14=20$ dollars.
+Let $h$ be the number of hours. [Both hires last the same time.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$12+4h=6+7h$ [Set the total prices equal.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$12=6+3h$ [Subtract $4h$ from both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$6=3h$ [Subtract 6.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$h=2$ hours [Divide by 3.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$12+4(2)=6+7(2)=20$ [Both hires cost 20 dollars.]{.annotation}
 
 :::

@@ -1,11 +1,21 @@
 ## Two questions about one club
 
-A club has 120 members. Of these, 18 are juniors and 35% volunteer. What percentage are juniors? How many volunteer?
+A club has 120 members. Of these, 18 are juniors and 35% volunteer.
 
-Try this on paper before selecting **Next**.
+On paper:
+
+1. Find the percentage who are juniors.
+2. Find how many members volunteer.
+3. Select **Next** to compare your working.
 
 ::: {.fragment}
 
-Juniors: $\dfrac{18}{120}\times100=15\%$. Volunteers: $0.35\times120=42$ people. The questions ask for different units.
+$\dfrac{18}{120}\times100=15\%$ [Compare the juniors with the whole club.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$0.35\times120=42$ volunteers [Multiply the whole club by the volunteer rate to get a headcount.]{.annotation}
 
 :::

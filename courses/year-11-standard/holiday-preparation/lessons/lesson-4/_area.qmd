@@ -6,6 +6,24 @@ Try this on paper before selecting **Next**.
 
 ::: {.fragment}
 
-$42=\dfrac{h(5+9)}2=7h$, so $h=6$ cm. Substitution gives $\dfrac{6(14)}2=42$ cm².
+$42=\dfrac{h(5+9)}2$ [Substitute the area and both parallel sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$42=7h$ [Simplify the factor multiplying the height.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$h=6$ cm [Divide both sides by 7.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\dfrac{6(14)}2=42$ cm² [Check the area.]{.annotation}
 
 :::

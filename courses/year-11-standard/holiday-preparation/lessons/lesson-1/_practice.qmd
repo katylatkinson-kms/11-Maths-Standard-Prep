@@ -14,7 +14,9 @@ CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 
 ::::
 
-**15 min:** For $t=-3,-1,2,4$, calculate $2t^2+1$ and $10-t^3$ on paper, then check by calculator. **5 min:** Correct errors.
+1. **15 min:** For $t=-3,-1,2,4$, calculate $2t^2+1$ and $10-t^3$ on paper.
+2. Check your values by calculator.
+3. **5 min:** Correct errors.
 
 ::: {.fragment}
 

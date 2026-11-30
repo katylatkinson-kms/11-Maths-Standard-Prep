@@ -1,11 +1,27 @@
 ## Check the calculator entry
 
-A student gets $-29$ for $2x^2+3$ when $x=-4$. Find the correct value and explain the error.
+A student gets $-29$ for $2x^2+3$ when $x=-4$.
 
-Try this on paper before selecting **Next**.
+On paper:
+
+1. Find the correct value.
+2. Explain how the student got $-29$.
+3. Select **Next** to compare your working.
 
 ::: {.fragment}
 
-$2(-4)^2+3=2(16)+3=35$. The brackets make the entire negative number the base. Without brackets the calculator squares 4 before applying the minus sign.
+$2(-4)^2+3$ [Bracket the substituted value.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$2(16)+3=35$ [Square the bracket before multiplying.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$2(-4^2)+3=-29$ [Without brackets around the base, the minus sign is applied after squaring.]{.annotation}
 
 :::

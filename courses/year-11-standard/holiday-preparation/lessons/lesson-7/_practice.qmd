@@ -10,13 +10,24 @@ CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 
 ### Advanced textbook
 
-**25 min:** Use the situations in Ex 3G pp. 217–218 Q1(a, b), Q2(a, c), Q3 and Q4. For each, write the multiplier and calculate the change and final amount after **one period**. Check by adding or subtracting the change from the original.
+**25 min:** Use the situations in Ex 3G pp. 217–218 Q1(a, b), Q2(a, c), Q3 and Q4. For each situation, work with **one period**.
+
+1. Write the multiplier.
+2. Calculate the change.
+3. Calculate the final amount.
+4. Check by adding or subtracting the change from the original.
 
 [Check the six one-period answers](#/one-period-answers)
 
 ::::
 
-**10 min:** Compare 20% off an 85-dollar item with a 15-dollar voucher on the same item. Which is cheaper? Find the percentage increase from 80 to 92 dollars. **5 min:** Check your results and correct the first incorrect step. Select **Next** to compare.
+1. **10 min:** Find the price after 20% off an 85-dollar item.
+2. Find the price with a 15-dollar voucher on the same item.
+3. Decide which is cheaper.
+4. Find the percentage increase from 80 to 92 dollars.
+5. **5 min:** Check your results.
+6. Correct the first incorrect step.
+7. Select **Next** to compare.
 
 ::: {.fragment}
 
@@ -24,7 +35,10 @@ Check: 68 versus 70 dollars; the discount saves 2 dollars more. The increase is 
 
 :::
 
-**Optional extension.** A sale price of 72 dollars is 80% of the original. Find the original price and check.
+**Optional extension.** A sale price of 72 dollars is 80% of the original.
+
+1. Find the original price.
+2. Check it using the multiplier.
 
 ::: {.fragment}
 

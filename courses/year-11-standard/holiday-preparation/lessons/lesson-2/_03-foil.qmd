@@ -36,9 +36,7 @@ $(2x+3)(x+4)$
 
 ::: {.fragment}
 
-[Collect the two terms in $x$.]{.annotation}
-
-$2x^2+8x+3x+12=2x^2+11x+12$
+$2x^2+8x+3x+12=2x^2+11x+12$ [Collect the two terms in $x$.]{.annotation}
 
 :::
 
@@ -52,19 +50,27 @@ $2x^2+8x+3x+12=2x^2+11x+12$
 
 $(2x+3)(x-4)$
 
-Which two products change sign? Write all four products, then simplify.
+1. Predict which two products change sign.
+2. Write all four products.
+3. Collect like terms.
 
 :::
 
 ::: {.fragment}
 
-[Check your working]{.annotation}
+Outer and last [These products contain the term that changed sign.]{.annotation}
 
-The outer and last products change sign.
+:::
 
-$=2x^2-8x+3x-12$
+::: {.fragment}
 
-$=2x^2-5x-12$
+$=2x^2-8x+3x-12$ [Write the four products in FOIL order.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$=2x^2-5x-12$ [Collect the two terms in $x$.]{.annotation}
 
 :::
 

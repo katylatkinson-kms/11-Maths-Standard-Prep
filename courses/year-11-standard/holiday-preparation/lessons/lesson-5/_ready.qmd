@@ -1,6 +1,9 @@
 ## Which distance answers the question? {.formula-inputs}
 
-A van travels at 54 km/h for 0.8 s before braking. It travels 11 m while braking. Find its total stopping distance. Work on paper, then select an answer.
+A van travels at 54 km/h for 0.8 s before braking. It travels 11 m while braking. Find its total stopping distance.
+
+1. Work it out on paper.
+2. Select your answer.
 
 <div class="index-check" role="group" aria-label="Choose your answer">
 

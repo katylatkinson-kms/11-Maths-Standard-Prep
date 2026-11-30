@@ -13,6 +13,12 @@ An equation says that two expressions have the same value.
 
 These operations preserve the solutions. Choose an operation that makes the equation simpler.
 
-**Our approach:** expand and simplify; gather the unknown terms; isolate the unknown; check in the original equation.
+1. Expand the brackets.
+2. Collect like terms.
+3. Gather the unknown terms on one side.
+4. Isolate the unknown.
+5. Check in the original equation.
 
-Have paper ready. Use **Next** to reveal each step, then attempt each **Your turn** before revealing its solution.
+1. Select **Next** to reveal each worked step.
+2. Attempt **Your turn** on paper.
+3. Select **Next** to compare your working.

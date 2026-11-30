@@ -9,13 +9,19 @@ A triangle has area 30 cm² and base 12 cm. Find its height using $A=\dfrac{bh}{
 
 ::: {.fragment}
 
-$30=\dfrac{12h}{2}$. Multiply both sides by 2.
+$30=\dfrac{12h}{2}$ [Substitute the area and base.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$60=12h$, so $h=5$ cm.
+$60=12h$ [Multiply both sides by 2.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$h=5$ cm [Divide by 12.]{.annotation}
 
 :::
 
@@ -32,7 +38,19 @@ A triangle has area 28 cm² and height 8 cm. Find its base.
 
 ::: {.fragment}
 
-$28=\dfrac{8b}{2}$. Then $56=8b$, so $b=7$ cm.
+$28=\dfrac{8b}{2}$ [Substitute the area and height.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$56=8b$ [Multiply both sides by 2.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$b=7$ cm [Divide by 8.]{.annotation}
 
 :::
 

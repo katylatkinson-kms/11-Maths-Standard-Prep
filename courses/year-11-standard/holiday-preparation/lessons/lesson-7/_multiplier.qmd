@@ -11,13 +11,25 @@ An 80-dollar jacket is discounted by 15%.
 
 ::: {.fragment}
 
-Saving: $0.15\times80=12$ dollars.
+$0.15\times80=12$ dollars [The saving is 15% of the original price.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-You pay $100\%-15\%=85\%$. Sale price: $0.85\times80=68$ dollars.
+$100\%-15\%=85\%$ [Subtract the discount from one whole price.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$85\div100=0.85$ [The multiplier is the fraction of the original price you pay.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$0.85\times80=68$ dollars [Apply the multiplier to the original price.]{.annotation}
 
 :::
 
@@ -28,13 +40,34 @@ You pay $100\%-15\%=85\%$. Sale price: $0.85\times80=68$ dollars.
 
 <h3>Your turn</h3>
 
-A 48-dollar fee increases by 12.5%. Find the increase and the new fee.
+A 48-dollar fee increases by 12.5%.
+
+1. Find the increase in dollars.
+2. Find the new fee.
 
 :::
 
 ::: {.fragment}
 
-$0.125\times48=6$ dollars extra. The new fee is $112.5\%$ of the original: $1.125\times48=54$ dollars.
+$0.125\times48=6$ dollars [Find the increase alone.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$100\%+12.5\%=112.5\%$ [Keep the whole fee and add the increase.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$112.5\div100=1.125$ [Convert the new percentage to its multiplier.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$1.125\times48=54$ dollars [Apply it to the original fee.]{.annotation}
 
 :::
 
