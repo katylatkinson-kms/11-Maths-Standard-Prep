@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "**/*.qmd"
+    - "!**/_*.qmd"
+
+website:
+  title: "Year 11 Mathematics Standard Holiday Preparation"
+  description: "Refresh your Year 10 mathematics and prepare for Year 11 Mathematics Standard with short, independent revision lessons."
+  site-url: https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/
+  navbar:
+    title: "Year 11 Maths Standard"
+    background: light
+    left:
+      - href: study-calendar.qmd
+        text: Study calendar
+  page-footer:
+    left: "Year 11 Mathematics Standard · Holiday Preparation"
+  search: false
+
+lang: en-AU
+
+format:
+  html:
+    theme: cosmo
+    css: /assets/styles.css
+    toc: false
+    anchor-sections: false
+    smooth-scroll: true

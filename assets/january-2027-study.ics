@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Year 11 Maths Standard//Holiday Study Plan//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:standard-202701-lesson-1@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270103T210000Z
+DTEND:20270103T220000Z
+SUMMARY:Maths Standard lesson 1. Index laws with integer indices
+DESCRIPTION:Work through the lesson on paper then complete and check your t
+ extbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/courses/year
+ -11-standard/holiday-preparation/lessons/lesson-1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:standard-202701-lesson-2@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270105T210000Z
+DTEND:20270105T220000Z
+SUMMARY:Maths Standard lesson 2. Expanding brackets
+DESCRIPTION:Work through the lesson on paper then complete and check your t
+ extbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/courses/year
+ -11-standard/holiday-preparation/lessons/lesson-2.html
+END:VEVENT
+BEGIN:VEVENT
+UID:standard-202701-lesson-3@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270113T210000Z
+DTEND:20270113T220000Z
+SUMMARY:Maths Standard lesson 3. Linear equations with brackets
+DESCRIPTION:Work through the lesson on paper then complete and check your t
+ extbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/courses/year
+ -11-standard/holiday-preparation/lessons/lesson-3.html
+END:VEVENT
+BEGIN:VEVENT
+UID:standard-202701-lesson-4@katylatkinson-kms.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270114T210000Z
+DTEND:20270114T220000Z
+SUMMARY:Maths Standard lesson 4. Linear equations with fractions
+DESCRIPTION:Work through the lesson on paper then complete and check your t
+ extbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/courses/year
+ -11-standard/holiday-preparation/lessons/lesson-4.html
+END:VEVENT
+END:VCALENDAR

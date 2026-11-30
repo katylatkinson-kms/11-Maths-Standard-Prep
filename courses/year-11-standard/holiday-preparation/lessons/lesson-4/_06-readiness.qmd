@@ -1,0 +1,46 @@
+## Ready to practise? {#readiness .fraction-lesson}
+
+Solve $\dfrac{x+3}{2}-\dfrac{x-1}{4}=2$ **on paper**, then select your answer.
+
+<div class="index-check" role="group" aria-label="Choose the solution of the equation with fractions">
+
+<button type="button" data-choice="a" aria-pressed="false">A. $x=-5$</button>
+<button type="button" data-choice="b" aria-pressed="false">B. $x=3$</button>
+<button type="button" data-choice="c" aria-pressed="false">C. $x=1$</button>
+<button type="button" data-choice="d" aria-pressed="false">D. $x=4$</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite" aria-atomic="true">
+<div data-result="a" hidden>
+
+**Multiply the right-hand side too.** Clearing the fractions on the left but leaving $2$ unchanged gives this answer. Multiply both sides by $4$, so the right-hand side becomes $8$. Correct that line and try again.
+
+</div>
+<div data-result="b" hidden>
+
+**Check the subtracted numerator.** Expanding $-(x-1)$ gives $-x+1$. The minus sign applies to both terms inside the bracket. Correct that expansion and try again.
+
+</div>
+<div data-result="c" hidden>
+
+**Correct.** Multiply every term by the LCD, $4$, then expand and solve.
+
+$\begin{aligned}
+2(x+3)-(x-1)&=8\\
+2x+6-x+1&=8\\
+x+7&=8\\
+x&=1
+\end{aligned}$
+
+**Check:** $\mathrm{LHS}=\dfrac{(1)+3}{2}-\dfrac{(1)-1}{4}=2$ and $\mathrm{RHS}=2$, so $\mathrm{LHS}=\mathrm{RHS}$.
+
+</div>
+<div data-result="d" hidden>
+
+**Multiply the whole numerator.** $2(x+3)=2x+6$. Multiplying only the $x$ leaves an incorrect constant. Correct that expansion and try again.
+
+</div>
+</div>
+
+<button class="reset-check" type="button" hidden>Try again from the start</button>

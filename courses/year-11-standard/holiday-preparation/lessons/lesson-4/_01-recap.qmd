@@ -1,0 +1,15 @@
+## Clear the fractions; keep the balance {#recap}
+
+**Lesson 4 · Linear equations with fractions · About 19 minutes**
+
+**We are learning to** solve linear equations involving fractions by clearing denominators.
+
+**I can** choose a common multiplier, apply it to every term, solve the resulting equation and check my answer by substitution.
+
+- Multiply both sides by the **same non-zero number** to preserve the solutions.
+- Choose the **lowest common denominator (LCD)**. For 4 and 6, the first shared multiple is 12, so multiply every term by 12.
+- Multiply **every term**, including whole-number terms. A fraction bar groups the entire numerator.
+
+Then use Lesson 3's methods: expand brackets, collect like terms and isolate the unknown. This lesson uses numerical denominators.
+
+Have paper ready. Use **Next** to reveal each step, then attempt each **Your turn** before revealing its solution.

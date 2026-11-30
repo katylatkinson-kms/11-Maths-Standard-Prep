@@ -1,0 +1,74 @@
+## Choose a common multiplier {#two-denominators .fraction-lesson}
+
+The LCD of $4$ and $6$ is $12$. Multiply both sides by $12$ and keep each numerator in brackets.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$\dfrac{3x-1}{4}=\dfrac{x+5}{6}$
+
+::: {.fragment}
+
+$12\left(\dfrac{3x-1}{4}\right)=12\left(\dfrac{x+5}{6}\right)$
+
+:::
+::: {.fragment}
+
+$3(3x-1)=2(x+5)$
+
+[Since $12\div4=3$ and $12\div6=2$.]{.annotation}
+
+:::
+::: {.fragment}
+
+$9x-3=2x+10$ [Expand both brackets.]{.annotation}
+
+:::
+::: {.fragment}
+
+$7x-3=10$ [Subtract $2x$ from both sides.]{.annotation}
+
+:::
+::: {.fragment}
+
+$7x=13$ [Add $3$ to both sides.]{.annotation}
+
+:::
+::: {.fragment}
+
+$x=\dfrac{13}{7}$ [Divide both sides by $7$.]{.annotation}
+
+A fractional answer is valid. Leave it exact.
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$\dfrac{x+2}{3}+\dfrac{x-1}{6}=4$
+
+1. Find the LCD.
+2. Multiply every term by it and solve on paper.
+
+:::
+::: {.fragment}
+
+[Check your working: the LCD is $6$.]{.annotation}
+
+$\begin{aligned}
+2(x+2)+(x-1)&=24\\
+2x+4+x-1&=24\\
+3x+3&=24\\
+3x&=21\\
+x&=7
+\end{aligned}$
+
+Both fractions can be on the same side. Multiplying by $6$ clears both denominators and changes $4$ to $24$.
+
+:::
+:::::
+::::::

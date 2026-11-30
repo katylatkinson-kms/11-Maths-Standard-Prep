@@ -1,0 +1,62 @@
+## Check in the original equation {#substitution .substitution-check}
+
+Check whether $x=2$ solves $5x-2(x-3)=x+10$.
+
+Replace **every** $\mathbf{x}$ with $\mathbf{(2)}$. Matching blue symbols show exactly what changes; keep all other numbers and operations.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Left-hand side</h3>
+
+$\mathrm{LHS}=5\mathbf{x}-2(\mathbf{x}-3)$
+
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=5\mathbf{(2)}-2\bigl(\mathbf{(2)}-3\bigr)$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=10-2(-1)$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=10+2$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=12$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Right-hand side</h3>
+
+$\mathrm{RHS}=\mathbf{x}+10$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{RHS}}=\mathbf{(2)}+10$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{RHS}}=12$
+
+:::
+:::::
+::::::
+
+::: {.fragment}
+
+$\mathrm{LHS}=\mathrm{RHS}$, so $x=2$ is a solution.
+
+If the values differ, write $\mathrm{LHS}\ne\mathrm{RHS}$: the tested value does not satisfy the equation.
+
+:::

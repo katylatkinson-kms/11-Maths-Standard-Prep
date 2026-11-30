@@ -1,0 +1,33 @@
+---
+pagetitle: "Lesson 1 | Integer index laws"
+order: 1
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-1/_01-laws.qmd >}}
+
+{{< include lesson-1/_02-worked.qmd >}}
+
+{{< include lesson-1/_03-positive.qmd >}}
+
+{{< include lesson-1/_04-brackets.qmd >}}
+
+{{< include lesson-1/_05-combine.qmd >}}
+
+{{< include lesson-1/_06-division.qmd >}}
+
+{{< include lesson-1/_07-readiness.qmd >}}
+
+{{< include lesson-1/_08-practice.qmd >}}

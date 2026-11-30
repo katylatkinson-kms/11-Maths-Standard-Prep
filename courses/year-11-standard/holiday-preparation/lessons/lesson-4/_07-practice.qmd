@@ -1,0 +1,18 @@
+## Textbook practice {#practice .fraction-practice}
+
+CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024).
+
+| Time | Core practice |
+|:--|:--|
+| 8 min | **Exercise 1B, p. 14: Q3(d, l), Q4(b, h).** Clear single denominators and solve. |
+| 11 min | **Exercise 1D, p. 24: Q3(a, c, e, h).** Clear denominators on both sides. |
+| 14 min | **Exercise 1D, p. 24: Q4(a, c, e, f).** Solve equations involving added and subtracted fractions. |
+| 7 min | Check against the **answers on pp. 858 and 860**. Find the first incorrect line and redo any part you missed. |
+
+Include a full substitution check for **1B Q4(h)** and **1D Q4(f)**: show the original LHS and RHS, use brackets for replacements, then state whether $\mathrm{LHS}=\mathrm{RHS}$.
+
+**If you get stuck:** revisit slide 2 for missed multipliers, slide 3 for the LCD, or slide 4 for sign errors.
+
+**Optional extension:** Exercise 1D, p. 25, **Q7(a, b)** — apply the same method to three fractional terms.
+
+[Finish Unit 2: reflect on linear equations](../units/linear-equations.qmd#reflection) · [Return to program](/index.qmd)

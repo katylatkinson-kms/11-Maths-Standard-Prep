@@ -1,0 +1,62 @@
+## Check in the original equation {#substitution .substitution-check .fraction-lesson}
+
+Check $x=4$ in $\dfrac{3x-2}{4}=3-\dfrac{x-1}{6}$.
+
+Replace every blue $\mathbf{x}$ with blue $\mathbf{(4)}$. Keep the original denominators and all other numbers and operations.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Left-hand side</h3>
+
+$\mathrm{LHS}=\dfrac{3\mathbf{x}-2}{4}$
+
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=\dfrac{3\mathbf{(4)}-2}{4}$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=\dfrac{12-2}{4}$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{LHS}}=\dfrac{5}{2}$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Right-hand side</h3>
+
+$\mathrm{RHS}=3-\dfrac{\mathbf{x}-1}{6}$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{RHS}}=3-\dfrac{\mathbf{(4)}-1}{6}$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{RHS}}=3-\dfrac{3}{6}$
+
+:::
+::: {.fragment}
+
+$\phantom{\mathrm{RHS}}=\dfrac{5}{2}$
+
+:::
+:::::
+::::::
+
+::: {.fragment}
+
+$\mathrm{LHS}=\mathrm{RHS}$, so $x=4$ is a solution.
+
+If the values differ, write $\mathrm{LHS}\ne\mathrm{RHS}$ and look for the first incorrect step in your working.
+
+:::

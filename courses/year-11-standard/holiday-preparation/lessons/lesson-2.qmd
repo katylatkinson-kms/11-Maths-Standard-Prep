@@ -1,0 +1,33 @@
+---
+pagetitle: "Lesson 2 | Expanding brackets"
+order: 2
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-2/_01-single-bracket.qmd >}}
+
+{{< include lesson-2/_02-two-single-brackets.qmd >}}
+
+{{< include lesson-2/_03-foil.qmd >}}
+
+{{< include lesson-2/_04-perfect-square.qmd >}}
+
+{{< include lesson-2/_05-difference-of-squares.qmd >}}
+
+{{< include lesson-2/_06-check-square.qmd >}}
+
+{{< include lesson-2/_07-check-product.qmd >}}
+
+{{< include lesson-2/_08-practice.qmd >}}

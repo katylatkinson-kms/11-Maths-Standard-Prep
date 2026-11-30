@@ -1,0 +1,68 @@
+## Brackets on both sides {#both-sides}
+
+Expand each side before gathering the unknown terms. A negative or fractional solution can be correct.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$4(2x-3)=3(x+6)$
+
+::: {.fragment}
+
+[Expand both brackets.]{.annotation}
+
+$8x-12=3x+18$
+
+:::
+::: {.fragment}
+
+[Subtract $3x$ from both sides.]{.annotation}
+
+$5x-12=18$
+
+:::
+::: {.fragment}
+
+[Add $12$ to both sides.]{.annotation}
+
+$5x=30$
+
+:::
+::: {.fragment}
+
+[Divide both sides by $5$.]{.annotation}
+
+$\dfrac{5x}{5}=\dfrac{30}{5}\quad\Rightarrow\quad x=6$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$2(5-3x)=3(2x+7)$
+
+1. Solve on paper.
+2. Give your answer as an exact fraction.
+
+:::
+::: {.fragment}
+
+[Check your working]{.annotation}
+
+$\begin{aligned}
+10-6x&=6x+21\\
+10&=12x+21\\
+-11&=12x\\
+\dfrac{-11}{12}&=\dfrac{12x}{12}\\
+x&=-\dfrac{11}{12}
+\end{aligned}$
+
+Adding $6x$ to both sides gathers the unknown terms on the right. Then subtract $21$ and divide by $12$.
+
+:::
+:::::
+::::::

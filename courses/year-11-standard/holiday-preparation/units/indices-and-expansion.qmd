@@ -1,0 +1,30 @@
+---
+title: "Indices and expansion"
+subtitle: "Unit 1 · Lessons 1–2"
+---
+
+[All units](/index.qmd){.unit-back}
+
+## Lessons
+
+::: {.unit-lesson}
+[1. Index laws with integer indices](../lessons/lesson-1.qmd)
+
+Use products, quotients and powers together. Write your answer with positive indices.
+
+[Revisit first: Signed numbers and powers]{.prereq}
+:::
+
+::: {.unit-lesson}
+[2. Expanding brackets](../lessons/lesson-2.qmd)
+
+Use FOIL and recognise perfect squares and differences of two squares.
+
+[Revisit first: powers and multiplying signed terms]{.prereq}
+:::
+
+{{< include _reflect.qmd >}}
+
+[Continue to Unit 2: Linear equations](linear-equations.qmd){.back-link}
+
+[Return to all units](/index.qmd){.back-link}

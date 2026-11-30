@@ -1,0 +1,36 @@
+---
+pagetitle: "Lesson 3 | Linear equations with brackets"
+order: 3
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-in-header: ../../../../assets/substitution-colours.html
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-3/_01-recap.qmd >}}
+
+{{< include lesson-3/_02-one-bracket.qmd >}}
+
+{{< include lesson-3/_03-both-sides.qmd >}}
+
+{{< include lesson-3/_04-subtract-bracket.qmd >}}
+
+{{< include lesson-3/_05-method-choice.qmd >}}
+
+{{< include lesson-3/_06-substitution.qmd >}}
+
+{{< include lesson-3/_06b-substitution-practice.qmd >}}
+
+{{< include lesson-3/_07-readiness.qmd >}}
+
+{{< include lesson-3/_08-practice.qmd >}}

@@ -1,0 +1,67 @@
+## One bracket, unknowns on both sides {#one-bracket}
+
+Expand the bracket first. Keep the equation balanced as you gather the unknown terms and isolate $x$.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$4(x+3)=2x+18$
+
+::: {.fragment}
+
+[Expand the bracket.]{.annotation}
+
+$4x+12=2x+18$
+
+:::
+::: {.fragment}
+
+[Subtract $2x$ from both sides.]{.annotation}
+
+$2x+12=18$
+
+:::
+::: {.fragment}
+
+[Subtract $12$ from both sides.]{.annotation}
+
+$2x=6$
+
+:::
+::: {.fragment}
+
+[Divide both sides by $2$.]{.annotation}
+
+$\dfrac{2x}{2}=\dfrac{6}{2}\quad\Rightarrow\quad x=3$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+$7x+5=3(4x-5)$
+
+Solve on paper, choosing operations that keep both sides equal.
+
+:::
+::: {.fragment}
+
+[Check your working]{.annotation}
+
+$\begin{aligned}
+7x+5&=12x-15\\
+5&=5x-15\\
+20&=5x\\
+\dfrac{20}{5}&=\dfrac{5x}{5}\\
+x&=4
+\end{aligned}$
+
+Subtracting $7x$ keeps the remaining $x$-coefficient positive. Then add $15$ and divide by $5$.
+
+:::
+:::::
+::::::

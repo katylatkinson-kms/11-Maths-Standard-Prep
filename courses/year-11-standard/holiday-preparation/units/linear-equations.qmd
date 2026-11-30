@@ -1,0 +1,28 @@
+---
+title: "Linear equations"
+subtitle: "Unit 2 · Lessons 3–4"
+---
+
+[All units](/index.qmd){.unit-back}
+
+## Lessons
+
+::: {.unit-lesson}
+[3. Linear equations with brackets](../lessons/lesson-3.qmd)
+
+Solve equations with unknowns on both sides and check by substitution.
+
+[Revisit first: Lesson 2, expanding brackets]{.prereq}
+:::
+
+::: {.unit-lesson}
+[4. Linear equations with fractions](../lessons/lesson-4.qmd)
+
+Clear the denominators from every term before solving.
+
+[Revisit first: Lesson 3 and common multiples]{.prereq}
+:::
+
+{{< include _reflect.qmd >}}
+
+[Return to all units](/index.qmd){.back-link}

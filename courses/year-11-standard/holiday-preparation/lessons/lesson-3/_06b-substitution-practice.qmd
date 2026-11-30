@@ -1,0 +1,46 @@
+## Your turn: check by substitution {#substitution-practice .substitution-check}
+
+Check your solution $x=4$ in $7x+5=3(4x-5)$.
+
+1. Write the original LHS and RHS separately.
+2. Replace every $x$ with $(4)$, then calculate each side.
+3. Finish with $\mathrm{LHS}=\mathrm{RHS}$ or $\mathrm{LHS}\ne\mathrm{RHS}$.
+
+Select Next when you are ready to compare your working.
+
+:::::: {.example-pair}
+::::: {.model}
+::: {.fragment}
+
+<h3>Left-hand side</h3>
+
+$\begin{aligned}
+\mathrm{LHS}&=7\mathbf{x}+5\\
+&=7\mathbf{(4)}+5\\
+&=28+5\\
+&=33
+\end{aligned}$
+
+:::
+:::::
+::::: {.paper}
+::: {.fragment}
+
+<h3>Right-hand side</h3>
+
+$\begin{aligned}
+\mathrm{RHS}&=3(4\mathbf{x}-5)\\
+&=3\bigl(4\mathbf{(4)}-5\bigr)\\
+&=3(16-5)\\
+&=33
+\end{aligned}$
+
+:::
+:::::
+::::::
+
+::: {.fragment}
+
+$\mathrm{LHS}=\mathrm{RHS}$, so $x=4$ is a solution.
+
+:::
