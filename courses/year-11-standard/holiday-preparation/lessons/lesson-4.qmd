@@ -25,10 +25,8 @@ format:
 
 {{< include lesson-4/_03-two-denominators.qmd >}}
 
-{{< include lesson-4/_05-substitution.qmd >}}
+{{< include lesson-4/_check-original.qmd >}}
 
-{{< include lesson-4/_formula.qmd >}}
-
-{{< include lesson-4/_area.qmd >}}
+{{< include lesson-4/_readiness.qmd >}}
 
 {{< include lesson-4/_07-practice.qmd >}}

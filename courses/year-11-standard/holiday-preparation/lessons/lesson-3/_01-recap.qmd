@@ -1,24 +1,24 @@
-## Keep the equation balanced {#recap}
+## Key rules to remember {#recap .rules-recap}
 
-**Lesson 3 · Linear equations with brackets · About 20 minutes**
+**Lesson 3 · Linear equations with brackets**
 
-**We are learning to** solve linear equations involving brackets and unknowns on both sides.
+We are learning to solve equations with brackets.
 
-**I can** expand and simplify an equation, isolate the unknown using equal operations on both sides, and verify my solution by substitution.
+I can keep both sides balanced and check my solution in the original equation.
 
-An equation says that two expressions have the same value.
+- Expand brackets first and collect like terms on each side.
+- Add or subtract the same quantity on both sides.
+- Multiply or divide both sides by the same non-zero number.
+- Check by substituting the solution into both sides of the original equation.
 
-- Add or subtract the **same quantity** on both sides.
-- Multiply or divide both sides by the **same non-zero number**.
+**Quick check on paper.** Solve $3(x+2)=15$.
 
-These operations preserve the solutions. Choose an operation that makes the equation simpler.
+Select **Next** to check your answer.
 
-1. Expand the brackets.
-2. Collect like terms.
-3. Gather the unknown terms on one side.
-4. Isolate the unknown.
-5. Check in the original equation.
+[Ready to work independently? Go to the readiness check](#readiness)
 
-1. Select **Next** to reveal each worked step.
-2. Attempt **Your turn** on paper.
-3. Select **Next** to compare your working.
+::: {.fragment}
+
+$3x+6=15$, so $3x=9$ and $x=3$. Check: $3(3+2)=15$.
+
+:::

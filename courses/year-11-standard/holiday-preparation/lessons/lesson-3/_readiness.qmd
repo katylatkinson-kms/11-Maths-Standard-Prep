@@ -1,0 +1,67 @@
+## Readiness check {#readiness}
+
+**Solve and check on paper**
+
+1. Solve $2(x+3)=x+10$.
+2. Check your solution in the original equation.
+
+A bike hire costs \$4 upfront plus \$3 for each hour. The total cost is \$19.
+
+1. Define the unknown.
+2. Write an equation for the total cost.
+3. Solve for the number of hours.
+4. Check the total using your answer.
+
+::: {.fragment}
+
+$2x+6=x+10$ [Expand the bracket.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$x+6=10$ [Subtract $x$ from both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$x=4$ [Subtract 6 from both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$2(4+3)=4+10=14$ [Both sides match when $x=4$.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+Let $h$ be the number of hours. [The charge depends on the hire time.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$4+3h=19$ [Add the fixed fee to the hourly charge.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$3h=15$ [Subtract 4 from both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$h=5$ [Divide both sides by 3.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$4+3(5)=19$ [The original cost confirms the bike was hired for 5 hours.]{.annotation}
+
+:::

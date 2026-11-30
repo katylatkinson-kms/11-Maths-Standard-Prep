@@ -1,29 +1,33 @@
-## Match the speed and time units {.formula-inputs}
-
-When time is in seconds and distance is in metres, write speed in metres per second.
+## Perimeter of a rectangle {.formula-inputs}
 
 :::::: {.example-pair}
 ::::: {.model}
 
 <h3>Worked example</h3>
 
-Convert 72 km/h to m/s.
+Find the perimeter of a rectangle 9 m long and 4 m wide.
 
 ::: {.fragment}
 
-$72$ km $=72\,000$ m [Convert the distance to metres.]{.annotation}
+$P=2(\mathbf{l}+\mathsf{w})$ [The length and width each occur twice.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$1$ h $=3600$ s [Convert the time to seconds.]{.annotation}
+$P=2\bigl(\mathbf{(9)}+\mathsf{(4)}\bigr)$ [Substitute the length and the width.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$\dfrac{72\,000}{3600}=20$ m/s [Divide distance by time. In general multiply km/h by $\dfrac{1000}{3600}$, or divide by 3.6.]{.annotation}
+$P=2(13)$ [Add inside the bracket first.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$P=26$ m [Double the sum. Perimeter is a length.]{.annotation}
 
 :::
 
@@ -34,38 +38,25 @@ $\dfrac{72\,000}{3600}=20$ m/s [Divide distance by time. In general multiply km/
 
 <h3>Your turn</h3>
 
-1. Convert 36 km/h to m/s.
-2. Find how far the cyclist travels in 0.8 s.
+Find the perimeter of a rectangle 10 cm long and 3 cm wide.
 
 :::
 
 ::: {.fragment}
 
-$36\div3.6=10$ m/s [Convert the speed before using seconds.]{.annotation}
+$P=2\bigl(\mathbf{(10)}+\mathsf{(3)}\bigr)$ [Substitute the side lengths.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$\mathbf{v}=\mathbf{10}$ m/s, $\mathsf{t}=\mathsf{0.8}$ s [Match each given value to its letter.]{.annotation}
+$P=2(13)$ [Add inside the bracket.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$d=\mathbf{v}\mathsf{t}$ [Distance equals speed times time.]{.annotation}
-
-:::
-
-::: {.fragment}
-
-$d=\mathbf{(10)}\mathsf{(0.8)}$ [Match the speed and time to their letters.]{.annotation}
-
-:::
-
-::: {.fragment}
-
-$d=8$ m [Multiply metres per second by seconds.]{.annotation}
+$P=26$ cm [Double the sum and use centimetres.]{.annotation}
 
 :::
 

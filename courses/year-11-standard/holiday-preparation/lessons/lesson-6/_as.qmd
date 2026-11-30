@@ -9,7 +9,7 @@
 
 <h3>Worked example</h3>
 
-What percentage of 80 students is 12 students?
+In the previous example, 15% of 80 students was 12 students. Now work in reverse. What percentage of 80 students is 12 students?
 
 ::: {.fragment}
 

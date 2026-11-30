@@ -26,7 +26,7 @@ Clear the denominators from every term before solving.
 ::: {.unit-lesson}
 [5. Applying formulas](../lessons/lesson-5.qmd)
 
-Substitute values, convert units and interpret reaction and braking distances.
+Substitute values into familiar area, perimeter and distance formulas.
 :::
 
 {{< include _reflect.qmd >}}

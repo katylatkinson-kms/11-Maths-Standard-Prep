@@ -1,0 +1,32 @@
+---
+pagetitle: "Optional extension 3 | Linear equations with brackets"
+order: 3
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-in-header: ../../../../assets/substitution-colours.html
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+## Optional extension
+
+Try these problems after completing the Year 10 review.
+
+{{< include lesson-3/_05-method-choice.qmd >}}
+
+{{< include lesson-3/_model.qmd >}}
+
+{{< include lesson-3/_hire.qmd >}}
+
+## Finish extension
+
+[Return to textbook practice](lesson-3.qmd#/practice)

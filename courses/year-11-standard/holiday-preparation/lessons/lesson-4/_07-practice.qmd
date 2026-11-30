@@ -6,29 +6,25 @@ CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 
 ### Standard textbook
 
-**20 min:** Ex 9B p. 753 Q8(d, i), p. 754 Q9(d, f), p. 757 Q15(a, c).
+**25 min:** Ex 9B p. 753 Q8(a, d, e, i), p. 754 Q9(a, c, d, f).
 
 ### Advanced textbook
 
-**20 min:** Ex 1B p. 14 Q3(d, l), Q4(b); Ex 1D p. 24 Q3(a, e), Q4(a).
+**25 min:** Ex 1B p. 14 Q3(d, g, h, l), Q4(b, e), Q6(a)(ii), Q6(c)(ii), Q6(d)(i).
 
 ::::
 
-**15 min:** Use $A=\dfrac{h(a+b)}2$. Lengths are in cm.
-
-1. Find $A$ for $h=5$, $a=8$, $b=12$.
-2. Find $h$ for $A=72$, $a=7$, $b=9$.
-3. Find $b$ for $A=54$, $h=6$, $a=5$.
-4. **5 min:** Check your results.
-5. Correct the first incorrect step.
-6. Select **Next** to compare.
+1. **10 min:** Solve $\dfrac{x-2}{4}+3=8$.
+2. Solve $\dfrac{x}{3}+\dfrac{x}{6}=9$.
+3. Solve $2=\dfrac{x+1}{5}-1$.
+4. **5 min:** Check each answer by substitution.
 
 ::: {.fragment}
 
-Substitute to check: 50 cm², 9 cm, 13 cm.
+In order, $x=22$, $x=18$ and $x=14$. Each makes both sides of its original equation equal.
 
 :::
 
-[Optional worked examples](extension-4.qmd) · **Textbook extension.** Standard Ex 3G p. 217 Q6(g) and p. 218 Q8(b): set the whole expressions equal to 2 and 4 respectively and solve. Advanced Ex 1D p. 24 Q4(e, f).
+[Optional extension: harder equations and finding missing dimensions](extension-4.qmd)
 
 [Continue to Lesson 5](lesson-5.qmd) · [Return to program](/index.qmd)

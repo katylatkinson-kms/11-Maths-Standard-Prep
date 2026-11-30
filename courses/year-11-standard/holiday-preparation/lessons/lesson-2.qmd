@@ -16,6 +16,8 @@ format:
     transition: none
 ---
 
+{{< include lesson-2/_recall.qmd >}}
+
 {{< include lesson-2/_01-single-bracket.qmd >}}
 
 {{< include lesson-2/_02-two-single-brackets.qmd >}}

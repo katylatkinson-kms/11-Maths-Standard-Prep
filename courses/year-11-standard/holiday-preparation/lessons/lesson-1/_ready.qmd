@@ -1,12 +1,28 @@
-## Check the calculator entry
-
-A student gets $-29$ for $2x^2+3$ when $x=-4$.
+## Readiness check {#readiness}
 
 On paper:
 
-1. Find the correct value.
-2. Explain how the student got $-29$.
-3. Select **Next** to compare your working.
+1. Simplify $\dfrac{y^2(y^3)^2}{y^5}$, for $y\ne0$.
+2. Find the correct value of $2x^2+3$ when $x=-4$.
+3. Explain how a student got $-29$ in Question 2.
+
+::: {.fragment}
+
+$\dfrac{y^2y^6}{y^5}$ [Multiply the indices in the power of a power.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\dfrac{y^8}{y^5}$ [Add the indices in the numerator.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$y^3$ [Subtract the denominator index.]{.annotation}
+
+:::
 
 ::: {.fragment}
 

@@ -1,13 +1,23 @@
-## Lesson 5 · Applying formulas
+## Key rules to remember {.rules-recap}
 
-We are learning to substitute into formulas and interpret the result.
+**Lesson 5 · Applying formulas**
 
-I can match each value to its symbol, check units and answer the question.
+We are learning to substitute values into familiar formulas.
 
-**Quick recall.** What is $2.5^2$? How many seconds are in an hour?
+I can match values to letters and give the answer with units.
+
+- Match each given value to its letter before substituting.
+- Use compatible units. With km/h, write the time in hours.
+- Follow the order of operations. Use square units for area and length units for distance or perimeter.
+
+**Quick check on paper.** Use $A=lw$ to find the area of a rectangle 7 cm long and 4 cm wide.
+
+Select **Next** to check your answer.
+
+[Ready to work independently? Go to the readiness check](#readiness)
 
 ::: {.fragment}
 
-$2.5\times2.5=6.25$. One hour is $60\times60=3600$ seconds.
+$A=7\times4=28$ cm². Both side lengths are in centimetres.
 
 :::

@@ -1,48 +1,25 @@
-## Which distance answers the question? {.formula-inputs}
+## Readiness check {#readiness .formula-inputs}
 
-A van travels at 54 km/h for 0.8 s before braking. It travels 11 m while braking. Find its total stopping distance.
+A rectangular garden is 11 m long and 6 m wide.
 
-1. Work it out on paper.
-2. Select your answer.
+1. Find the area using $A=lw$.
+2. Find the perimeter using $P=2(l+w)$.
+3. Explain why the answers have different units.
 
-<div class="index-check" role="group" aria-label="Choose your answer">
+::: {.fragment}
 
-<button type="button" data-choice="0" aria-pressed="false">12 m</button>
-<button type="button" data-choice="1" aria-pressed="false">23 m</button>
-<button type="button" data-choice="2" aria-pressed="false">43.2 m</button>
-<button type="button" data-choice="3" aria-pressed="false">54.2 m</button>
+$A=\mathbf{(11)}\mathsf{(6)}=66$ m² [Area measures the surface in square metres.]{.annotation}
 
-</div>
+:::
 
-<div class="check-feedback" aria-live="polite">
-<div data-result="0" hidden>
+::: {.fragment}
 
-12 m is the reaction distance. Include the braking distance.
+$P=2\bigl(\mathbf{(11)}+\mathsf{(6)}\bigr)$ [Use the same dimensions in the perimeter formula.]{.annotation}
 
-</div>
-<div data-result="1" hidden>
+:::
 
-Correct. $54\div3.6=15$ m/s.
+::: {.fragment}
 
-Speed $\mathbf{v}=\mathbf{15}$ m/s; time $\mathsf{t}=\mathsf{0.8}$ s.
+$P=2(17)=34$ m [Perimeter measures the length around the boundary.]{.annotation}
 
-$d=\mathbf{v}\mathsf{t}$
-
-$d=\mathbf{(15)}\mathsf{(0.8)}=12$ m.
-
-Total distance is $12+11=23$ m.
-
-</div>
-<div data-result="2" hidden>
-
-Convert the speed to m/s before multiplying by seconds. Then add the braking distance.
-
-</div>
-<div data-result="3" hidden>
-
-You added the braking distance. Convert the speed to m/s before calculating the first distance.
-
-</div>
-</div>
-
-<button type="button" class="reset-check" hidden>Try again</button>
+:::

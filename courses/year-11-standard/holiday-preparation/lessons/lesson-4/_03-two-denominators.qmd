@@ -1,87 +1,58 @@
-## Choose a common multiplier {#two-denominators .fraction-lesson}
-
-The LCD of $4$ and $6$ is $12$. Multiply both sides by $12$ and keep each numerator in brackets.
+## Clear two denominators {#two-denominators .fraction-lesson}
 
 :::::: {.example-pair}
 ::::: {.model}
 
 <h3>Worked example</h3>
 
-$\dfrac{3x-1}{4}=\dfrac{x+5}{6}$
+$\dfrac{x}{2}+\dfrac{x}{3}=10$
 
 ::: {.fragment}
 
-$12\left(\dfrac{3x-1}{4}\right)=12\left(\dfrac{x+5}{6}\right)$ [Multiply both sides by the LCD.]{.annotation}
+$3x+2x=60$ [Multiply every term by the lowest common denominator, 6.]{.annotation}
 
 :::
+
 ::: {.fragment}
 
-$3(3x-1)=2(x+5)$ [Since $12\div4=3$ and $12\div6=2$.]{.annotation}
+$5x=60$ [Collect like terms.]{.annotation}
 
 :::
+
 ::: {.fragment}
 
-$9x-3=2x+10$ [Expand both brackets.]{.annotation}
+$x=12$ [Divide both sides by 5.]{.annotation}
 
 :::
-::: {.fragment}
 
-$7x-3=10$ [Subtract $2x$ from both sides.]{.annotation}
-
-:::
-::: {.fragment}
-
-$7x=13$ [Add $3$ to both sides.]{.annotation}
-
-:::
-::: {.fragment}
-
-$x=\dfrac{13}{7}$ [Divide both sides by $7$.]{.annotation}
-
-A fractional answer is valid. Leave it exact.
-
-:::
 :::::
 ::::: {.paper}
+
 ::: {.fragment}
 
 <h3>Your turn</h3>
 
-$\dfrac{x+2}{3}+\dfrac{x-1}{6}=4$
-
-1. Find the LCD.
-2. Multiply every term by it.
-3. Solve on paper.
-
-:::
-::: {.fragment}
-
-$2(x+2)+(x-1)=24$ [Multiply every term by the LCD, 6.]{.annotation}
+Solve $\dfrac{x}{3}+\dfrac{x}{4}=14$ on paper.
 
 :::
 
 ::: {.fragment}
 
-$2x+4+x-1=24$ [Expand both brackets.]{.annotation}
+$4x+3x=168$ [Multiply each term by 12.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$3x+3=24$ [Collect like terms.]{.annotation}
+$7x=168$ [Collect like terms.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$3x=21$ [Subtract 3 from both sides.]{.annotation}
+$x=24$ [Divide both sides by 7.]{.annotation}
 
 :::
 
-::: {.fragment}
-
-$x=7$ [Divide both sides by 3.]{.annotation}
-
-:::
 :::::
 ::::::

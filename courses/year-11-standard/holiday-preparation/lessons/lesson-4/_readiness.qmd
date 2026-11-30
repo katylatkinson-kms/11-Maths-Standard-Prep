@@ -1,0 +1,47 @@
+## Readiness check {#readiness .fraction-lesson}
+
+1. Solve $\dfrac{x+2}{3}+1=6$.
+2. Solve $\dfrac{x}{2}+\dfrac{x}{5}=7$.
+3. Check each solution in the original equation.
+
+::: {.fragment}
+
+$x+2+3=18$ [Multiply every term in the first equation by 3.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$x=13$ [Subtract 5 from both sides.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\dfrac{13+2}{3}+1=6$ [The first solution checks.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$5x+2x=70$ [Multiply every term in the second equation by 10.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$7x=70$ [Collect like terms.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$x=10$ [Divide both sides by 7.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\dfrac{10}{2}+\dfrac{10}{5}=7$ [The second solution checks.]{.annotation}
+
+:::

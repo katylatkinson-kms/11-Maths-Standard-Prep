@@ -28,7 +28,7 @@ $\dfrac{16}{80}\times100=20\%$ decrease [Compare with the starting price of 80 d
 
 <h3>Your turn</h3>
 
-The price then rises from 64 to 80 dollars. Find the percentage increase.
+A different item rises in price from 64 to 80 dollars. Find the percentage increase.
 
 :::
 

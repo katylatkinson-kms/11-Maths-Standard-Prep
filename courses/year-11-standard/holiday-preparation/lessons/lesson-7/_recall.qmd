@@ -1,13 +1,26 @@
-## Lesson 7 · Applying percentages
+## Key rules to remember {.rules-recap}
 
-We are learning to apply percentage changes to amounts.
+**Lesson 7 · Applying percentages**
 
-I can choose a multiplier and explain which amount represents 100%.
+We are learning to use multipliers for a single percentage change.
 
-**Quick recall.** Find 15% of 100 dollars. How much remains after that discount?
+I can find the change and the new amount and explain the difference between the multipliers.
+
+- The original amount represents 100%, or a multiplier of 1.
+- To find the change alone, multiply by the percentage written as a decimal.
+- For the new amount, add the decimal to 1 for an increase or subtract it from 1 for a decrease.
+
+**Quick check on paper.** A price is reduced by 15%.
+
+1. Write the multiplier for the saving.
+2. Write the multiplier for the sale price.
+
+Select **Next** to check your answer.
+
+[Ready to work independently? Go to the readiness check](#readiness)
 
 ::: {.fragment}
 
-The discount is 15 dollars. $100-15=85$ dollars remains.
+The saving is 15% of the original, so use $0.15$. The sale price is $100\%-15\%=85\%$, so use $0.85$.
 
 :::

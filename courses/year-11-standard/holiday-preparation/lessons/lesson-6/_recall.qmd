@@ -1,13 +1,26 @@
-## Lesson 6 · Using percentages
+## Key rules to remember {.rules-recap}
 
-We are learning to find percentages of quantities and express one quantity as a percentage of another.
+**Lesson 6 · Using percentages**
 
-I can identify the whole and choose the correct operation.
+We are learning to calculate a percentage of a quantity and express one amount as a percentage of another.
 
-**Quick recall.** Write 15% and 5% as decimals.
+I can identify the whole and choose the operation that answers the question.
+
+- The whole represents 100%.
+- To find a percentage of an amount, convert the percentage to a decimal and multiply by the whole.
+- To express a part as a percentage, match units and calculate $\dfrac{\text{part}}{\text{whole}}\times100$.
+
+**Quick check on paper**
+
+1. Find 20% of 60.
+2. Express 15 as a percentage of 60.
+
+Select **Next** to check your answer.
+
+[Ready to work independently? Go to the readiness check](#readiness)
 
 ::: {.fragment}
 
-$15\div100=0.15$ and $5\div100=0.05$. The whole is 100%, or 1.
+$0.20\times60=12$. For the comparison, $\dfrac{15}{60}\times100=25\%$.
 
 :::

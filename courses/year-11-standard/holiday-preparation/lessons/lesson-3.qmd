@@ -25,14 +25,10 @@ format:
 
 {{< include lesson-3/_04-subtract-bracket.qmd >}}
 
-{{< include lesson-3/_05-method-choice.qmd >}}
-
 {{< include lesson-3/_06-substitution.qmd >}}
 
 {{< include lesson-3/_06b-substitution-practice.qmd >}}
 
-{{< include lesson-3/_model.qmd >}}
-
-{{< include lesson-3/_hire.qmd >}}
+{{< include lesson-3/_readiness.qmd >}}
 
 {{< include lesson-3/_08-practice.qmd >}}

@@ -1,13 +1,25 @@
-## Lesson 1 · Integer index laws
+## Key rules to remember {.rules-recap}
 
-We are learning to apply powers and roots.
+**Lesson 1 · Integer index laws**
 
-I can evaluate a formula containing a power.
+We are learning to apply index laws to simplify powers.
 
-**Quick recall.** What are $3^2$, $2^3$ and $\sqrt{49}$?
+I can choose the right operation on the indices.
+
+- Same base, multiply: add the indices. $x^3x^2=x^5$
+- Same base, divide: subtract the indices. $\dfrac{x^7}{x^3}=x^4$ for $x\ne0$.
+- Power of a power: multiply the indices. $(x^3)^2=x^6$
+- Zero index: a non-zero base to the power of zero is 1. $5^0=1$
+- Negative index: take the reciprocal. $2^{-3}=\dfrac{1}{2^3}=\dfrac18$
+
+**Quick check on paper.** Simplify $\dfrac{(x^2)^3}{x^4}$ for $x\ne0$.
+
+Select **Next** to check your answer.
+
+[Ready to work independently? Go to the readiness check](#readiness)
 
 ::: {.fragment}
 
-They are 9, 8 and 7. A square root undoes squaring for non-negative inputs.
+$\dfrac{x^6}{x^4}=x^2$. Multiply the indices in the numerator, then subtract when dividing.
 
 :::

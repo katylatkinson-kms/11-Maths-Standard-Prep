@@ -6,24 +6,23 @@ CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 
 ### Standard textbook
 
-**30 min:** Ex 9D pp. 765–767 Q2(a–e), Q3(a, c), Q4(b, d), Q10(a, b), Q11(a, b).
+**25 min:** Ex 9D p. 765 Q2(b, c); Ex 2E p. 109 Q3(a–e), Q4(b, e), p. 110 Q5(a, b).
 
 ### Advanced textbook
 
-**30 min:** Ex 1A p. 9 Q6(a–d); Ex 4G p. 299 Q2(a, c, e), Q3(a, b); Comparing speeds p. 53 Q2(a)(i–ii).
+**25 min:** Ex 1A p. 9 Q6(a–d); Ex 4G p. 299 Q2(a–f).
 
 ::::
 
-**5 min:** An object travels at 18 km/h for 4 s, then another 7 m.
-
-1. Find each distance in metres.
-2. Find the total distance.
-3. **5 min:** Check the units.
-4. Correct any errors.
+1. **10 min:** Find the area of a rectangular room 5.2 m long and 3 m wide.
+2. Find the perimeter of the same room.
+3. Find the distance covered at 24 km/h in 45 minutes.
+4. **5 min:** Check the units of each answer.
+5. Correct any errors.
 
 ::: {.fragment}
 
-First distance: 5 m/s × 4 s = 20 m. Total: 27 m.
+Area: $5.2(3)=15.6$ m². Perimeter: $2(5.2+3)=16.4$ m. Distance: $24(0.75)=18$ km.
 
 :::
 

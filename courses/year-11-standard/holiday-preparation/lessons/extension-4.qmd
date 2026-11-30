@@ -23,6 +23,17 @@ format:
 
 {{< include lesson-4/_06-readiness.qmd >}}
 
+{{< include lesson-4/_05-substitution.qmd >}}
+
+{{< include lesson-4/_formula.qmd >}}
+
+{{< include lesson-4/_area.qmd >}}
+
+## Optional textbook practice
+
+- Standard: Ex 9B p. 757 Q15(a, c). Ex 3G p. 217 Q6(g) and p. 218 Q8(b): set the whole expressions equal to 2 and 4 respectively and solve.
+- Advanced: Ex 1D p. 24 Q3(a, e), Q4(a, e, f).
+
 ## Finish extension
 
 [Return to textbook practice](lesson-4.qmd#/practice)

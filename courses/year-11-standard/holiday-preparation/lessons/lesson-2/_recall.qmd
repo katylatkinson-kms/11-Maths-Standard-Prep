@@ -1,0 +1,23 @@
+## Key rules to remember {.rules-recap}
+
+**Lesson 2 · Expanding brackets**
+
+We are learning to expand single brackets and collect like terms.
+
+I can use a signed multiplier and check an expansion by substitution.
+
+- Multiply every term inside the bracket by the outside factor.
+- Keep each sign with its term. A negative times a negative is positive.
+- Collect terms with the same variable and power. Keep constants together.
+
+**Quick check on paper.** Expand $-2(x-5)+3x$.
+
+Select **Next** to check your answer.
+
+[Ready to work independently? Go to the readiness check](#readiness)
+
+::: {.fragment}
+
+$-2x+10+3x=x+10$. Distribute $-2$ to both terms before collecting.
+
+:::

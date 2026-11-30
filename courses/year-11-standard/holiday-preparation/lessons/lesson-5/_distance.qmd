@@ -1,41 +1,27 @@
-## Read the two distances {.formula-inputs}
-
-<div class="distance-strip" aria-label="From spotting a hazard to stopping"><span>Spot hazard → Reaction distance</span><span>Start braking → Braking distance → Stop</span></div>
+## Distance at a constant speed {.formula-inputs}
 
 :::::: {.example-pair}
 ::::: {.model}
 
 <h3>Worked example</h3>
 
-A driver travels at 20 m/s for 1.5 s before braking, then travels 18 m while braking.
+A cyclist rides at 18 km/h for 2 hours. Find the distance.
 
 ::: {.fragment}
 
-$\mathbf{v}=\mathbf{20}$ m/s, $\mathsf{t}=\mathsf{1.5}$ s [Match each given value to its letter.]{.annotation}
+$d=\mathbf{v}\mathsf{t}$ [At a steady speed, distance equals speed times time.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$d=\mathbf{v}\mathsf{t}$ [Reaction distance equals speed times reaction time.]{.annotation}
+$d=\mathbf{(18)}\mathsf{(2)}$ [Match the speed and time to their letters. The time is already in hours.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$d=\mathbf{(20)}\mathsf{(1.5)}$ [Match the speed and time to their letters.]{.annotation}
-
-:::
-
-::: {.fragment}
-
-$d=30$ m [Multiply metres per second by seconds.]{.annotation}
-
-:::
-
-::: {.fragment}
-
-$30+18=48$ m [Add the braking distance to the reaction distance.]{.annotation}
+$d=36$ km [Multiply to find the distance in kilometres.]{.annotation}
 
 :::
 
@@ -46,13 +32,25 @@ $30+18=48$ m [Add the braking distance to the reaction distance.]{.annotation}
 
 <h3>Your turn</h3>
 
-A cyclist travels 8 m before braking and stops 5 m farther on. What is the total stopping distance?
+A cyclist travels at 16 km/h for 30 minutes. Find the distance.
 
 :::
 
 ::: {.fragment}
 
-$8+5=13$ m [The 5 m measures only the braking distance.]{.annotation}
+$30$ min $=0.5$ h [Write the time in hours to match km/h.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$d=\mathbf{(16)}\mathsf{(0.5)}$ [Substitute speed and time.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$d=8$ km [Multiply and use kilometres.]{.annotation}
 
 :::
 

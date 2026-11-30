@@ -16,7 +16,7 @@ Identify the whole, calculate a percentage of a quantity and express a part as a
 ::: {.unit-lesson}
 [7. Applying percentages](../lessons/lesson-7.qmd)
 
-Choose a multiplier for a saving, a sale price or an increase. Compare successive changes.
+Choose multipliers to find the amount of a single percentage change and the new value.
 :::
 
 {{< include _reflect.qmd >}}

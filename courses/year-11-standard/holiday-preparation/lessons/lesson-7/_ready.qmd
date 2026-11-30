@@ -1,27 +1,45 @@
-## Do the changes cancel?
+## Readiness check {#readiness}
 
-A 120-dollar jacket is discounted by 25%. Its sale price is then increased by 25%.
+A \$120 jacket is discounted by 25%.
 
-On paper:
-
-1. Predict the final price.
-2. Justify your prediction.
-3. Select **Next** to compare your working.
+1. Write the multiplier for the saving.
+2. Write the multiplier for the sale price.
+3. Find the saving in dollars.
+4. Find the sale price.
+5. Check by subtracting the saving from the original price.
 
 ::: {.fragment}
 
-$120(0.75)=90$ dollars [A 25% discount leaves 75% of the original price.]{.annotation}
+$25\%=0.25$ [This fraction of the price is taken off.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$90(1.25)=112.50$ dollars [Apply the increase to the sale price.]{.annotation}
+$100\%-25\%=75\%$ [This fraction of the original price remains.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$30$ dollars off, $22.50$ dollars back on [The changes use different starting prices.]{.annotation}
+$75\%=0.75$ [Write the proportion paid as a decimal.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$120(0.25)=30$ dollars [Find the saving.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$120(0.75)=90$ dollars [Find the sale price.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$120-30=90$ dollars [Check using the saving.]{.annotation}
 
 :::

@@ -6,24 +6,26 @@ CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 
 ### Standard textbook
 
-**23 min:** Ex 9B p. 751 Q4(c, f, i), p. 752 Q5(a, d), Q6(a, c).
+**25 min:** Ex 9B p. 751 Q4(c, f, i), p. 752 Q5(a, d), Q6(a, c).
 
 ### Advanced textbook
 
-**23 min:** Ex 1B p. 13 Q2(c, f, g, j, m), p. 15 Q13(a).
+**25 min:** Ex 1B p. 13 Q2(c, f, g, j, m), p. 15 Q8(c)(i–ii), Q13(a).
 
 ::::
 
-1. **12 min:** Write an equation for a trip that costs 8 dollars plus 3 dollars per km and has a fare of 35 dollars.
+1. **10 min:** A trip costs \$8 plus \$3 per kilometre. Write an equation for a trip that costs \$35.
 2. Solve for the distance.
-3. Write an equation for the distance at which this fare equals 2 dollars plus 5 dollars per km.
-4. Solve for that distance.
-5. **5 min:** Check both costs.
+3. A car park charges \$6 plus \$4 per hour. Write an equation for a stay that costs \$30.
+4. Solve for the number of hours.
+5. **5 min:** Check both answers in the original equations.
 
 ::: {.fragment}
 
-Answers: 9 km and 3 km (both fares 17 dollars).
+The trip is 9 km because $8+3(9)=35$. The stay is 6 hours because $6+4(6)=30$.
 
 :::
+
+[Optional extension: compare two pricing plans](extension-3.qmd)
 
 [Continue to Lesson 4](lesson-4.qmd) · [Return to program](/index.qmd)

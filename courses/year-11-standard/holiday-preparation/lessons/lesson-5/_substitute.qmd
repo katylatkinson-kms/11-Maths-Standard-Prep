@@ -1,31 +1,27 @@
-## Read the rule before calculating {.formula-inputs}
-
-1. Identify the unknown.
-2. Write the formula.
-3. Match each highlighted letter to its bracketed replacement.
+## Area of a rectangle {.formula-inputs}
 
 :::::: {.example-pair}
 ::::: {.model}
 
 <h3>Worked example</h3>
 
-Bike hire costs $C=8+4\mathbf{h}$ dollars for $h$ hours. Find the cost for 3 hours.
+Find the area of a rectangle with length 8 cm and width 5 cm.
 
 ::: {.fragment}
 
-$C=8+4\mathbf{(3)}$ [Replace the hours with 3. The fixed fee stays at 8.]{.annotation}
+$A=\mathbf{l}\mathsf{w}$ [Choose the rectangle area formula.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$C=8+12$ [Multiply the hourly charge by 3.]{.annotation}
+$A=\mathbf{(8)}\mathsf{(5)}$ [Match 8 to the length and 5 to the width.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$C=20$ dollars [Add the fixed fee.]{.annotation}
+$A=40$ cm² [Multiply the lengths and use square centimetres.]{.annotation}
 
 :::
 
@@ -36,19 +32,19 @@ $C=20$ dollars [Add the fixed fee.]{.annotation}
 
 <h3>Your turn</h3>
 
-A square garden bed has side $\mathbf{s}=\mathbf{2.5}$ m. Use $A=\mathbf{s}^2$ to find its area.
+Find the area of a rectangle 12 m long and 7 m wide.
 
 :::
 
 ::: {.fragment}
 
-$A=\mathbf{(2.5)}^2$ [Replace the side length with 2.5.]{.annotation}
+$A=\mathbf{(12)}\mathsf{(7)}$ [Substitute the given lengths into the same formula.]{.annotation}
 
 :::
 
 ::: {.fragment}
 
-$A=6.25$ m² [Squaring a length gives square units.]{.annotation}
+$A=84$ m² [Multiply and write square metres.]{.annotation}
 
 :::
 

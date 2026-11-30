@@ -1,15 +1,5 @@
 ## Year 10 recap: expanding one bracket {#single-bracket}
 
-We are learning to expand single brackets and collect like terms.
-
-I can distribute a signed multiplier to every term and simplify.
-
-- The outside multiplier applies to every term inside the bracket.
-- Each sign stays with its term.
-
-1. Try the example on paper.
-2. Select **Next** to compare.
-
 :::::: {.example-pair}
 
 ::::: {.model}

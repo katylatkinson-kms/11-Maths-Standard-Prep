@@ -17,7 +17,7 @@ CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 3. Calculate the final amount.
 4. Check by adding or subtracting the change from the original.
 
-[Check the six one-period answers](#/one-period-answers)
+[Check the six one-period answers](#one-period-answers)
 
 ::::
 
@@ -35,15 +35,6 @@ Check: 68 versus 70 dollars; the discount saves 2 dollars more. The increase is 
 
 :::
 
-**Optional extension.** A sale price of 72 dollars is 80% of the original.
-
-1. Find the original price.
-2. Check it using the multiplier.
-
-::: {.fragment}
-
-Original price: $72\div0.80=90$ dollars. Check: $90(0.80)=72$ dollars.
-
-:::
+[Optional extension: successive changes and finding the original price](extension-7.qmd)
 
 [Reflect on Unit 3](../units/percentages.qmd#reflection) · [Return to program](/index.qmd)

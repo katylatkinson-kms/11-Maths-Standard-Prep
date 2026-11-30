@@ -1,0 +1,33 @@
+## Check in the original equation {#substitution .substitution-check .fraction-lesson}
+
+Check whether $x=12$ solves $\dfrac{x}{2}+\dfrac{x}{3}=10$.
+
+::: {.fragment}
+
+$\mathrm{LHS}=\dfrac{\mathbf{x}}{2}+\dfrac{\mathbf{x}}{3}$ [Start with the original left-hand side.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\mathrm{LHS}=\dfrac{\mathbf{(12)}}{2}+\dfrac{\mathbf{(12)}}{3}$ [Replace each blue letter with the same value.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\mathrm{LHS}=6+4$ [Divide before adding.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\mathrm{LHS}=10$ [Add the two results.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$\mathrm{LHS}=\mathrm{RHS}$ [Both sides equal 10, so 12 is a solution.]{.annotation}
+
+:::

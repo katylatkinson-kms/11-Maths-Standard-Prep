@@ -1,0 +1,42 @@
+---
+pagetitle: "Optional extension 7 | Applying percentages"
+order: 7
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-7/_successive.qmd >}}
+
+## Find the original price
+
+A sale price of \$72 is 80% of the original.
+
+1. Find the original price.
+2. Check it using the multiplier.
+
+::: {.fragment}
+
+$\text{original price}=72\div0.80=90$ dollars [Undo multiplication by 0.80.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$90(0.80)=72$ dollars [Check the sale price.]{.annotation}
+
+:::
+
+## Finish extension
+
+[Return to textbook practice](lesson-7.qmd#/practice)

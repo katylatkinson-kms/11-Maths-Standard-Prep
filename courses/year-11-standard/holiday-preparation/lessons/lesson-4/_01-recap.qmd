@@ -1,20 +1,23 @@
-## Clear the fractions; keep the balance {#recap}
+## Key rules to remember {#recap .rules-recap}
 
-**Lesson 4 · Linear equations with fractions · About 19 minutes**
+**Lesson 4 · Linear equations with fractions**
 
-**We are learning to** solve linear equations involving fractions by clearing denominators.
+We are learning to solve equations with numerical denominators.
 
-**I can** choose a common multiplier, apply it to every term, solve the resulting equation and check my answer by substitution.
+I can clear the fractions by multiplying every term by a common denominator.
 
-1. Choose the lowest common denominator (LCD). For 4 and 6, the first shared multiple is 12.
-2. Multiply every term on both sides by the LCD, including whole-number terms.
-3. Expand the brackets.
-4. Collect like terms.
-5. Isolate the unknown.
+- Choose a common multiple of the denominators. The lowest one keeps the numbers small.
+- Multiply every term on both sides, including whole numbers.
+- A fraction bar groups the whole numerator. Keep it together when clearing fractions.
 
-- Multiplying both sides by the same non-zero number preserves the solutions.
-- A fraction bar groups the entire numerator. This lesson uses numerical denominators.
+**Quick check on paper.** Solve $\dfrac{x}{3}+2=6$.
 
-1. Select **Next** to reveal each worked step.
-2. Attempt **Your turn** on paper.
-3. Select **Next** to compare your working.
+Select **Next** to check your answer.
+
+[Ready to work independently? Go to the readiness check](#readiness)
+
+::: {.fragment}
+
+$x+6=18$, so $x=12$. Multiplying by 3 also changes 2 to 6 and 6 to 18.
+
+:::

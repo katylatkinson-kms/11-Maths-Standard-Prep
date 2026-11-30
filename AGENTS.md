@@ -10,7 +10,7 @@ can begin Year 11 with greater fluency and confidence.
 
 Assume students have encountered the content before, but may have
 forgotten it, developed misconceptions or not yet mastered it.
-Reintroduce essential ideas clearly without assuming secure recall.
+Keep the core lessons within familiar Year 10 content. Put optional applications that combine multiple skills or introduce a new context after the core practice.
 
 Students complete the program independently. All explanations,
 instructions, answers and feedback needed to learn must be accessible
@@ -72,7 +72,7 @@ the explanations or removing opportunities to practise.
 
 ## Lesson structure
 
-Open with a brief recap of the rules or procedures students will use. Include a one-sentence objective beginning “We are learning to…” and an observable success criterion beginning “I can…”. Move directly into the first example. Finish with a procedural readiness check, then the textbook practice slide.
+Open with a first slide that shows the key Year 10 rules and a short paper question. Reveal its answer on request and link directly to the independent readiness check for students who remember the method. Include a one-sentence objective beginning “We are learning to…” and an observable success criterion beginning “I can…”. Move directly into the first example. Finish with a procedural readiness check, then the textbook practice slide.
 
 Write multi-step student instructions as a numbered list with one action per line. Use bullets for independent reminders and keep a single short prompt on one line. Keep all the instructions for a paper attempt visible together while students work.
 

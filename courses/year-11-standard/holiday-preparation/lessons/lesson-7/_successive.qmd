@@ -1,0 +1,27 @@
+## Do the changes cancel?
+
+A 120-dollar jacket is discounted by 25%. Its sale price is then increased by 25%.
+
+On paper:
+
+1. Predict the final price.
+2. Justify your prediction.
+3. Select **Next** to compare your working.
+
+::: {.fragment}
+
+$120(0.75)=90$ dollars [A 25% discount leaves 75% of the original price.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$90(1.25)=112.50$ dollars [Apply the increase to the sale price.]{.annotation}
+
+:::
+
+::: {.fragment}
+
+$30$ dollars off, $22.50$ dollars back on [The changes use different starting prices.]{.annotation}
+
+:::
