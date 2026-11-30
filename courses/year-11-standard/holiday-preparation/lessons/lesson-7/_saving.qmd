@@ -1,0 +1,37 @@
+## Find the saving
+
+A bag costs 60 dollars. Which multiplier gives the amount saved in an 8% sale? Work on paper, then select an answer.
+
+<div class="index-check" role="group" aria-label="Choose your answer">
+
+<button type="button" data-choice="0" aria-pressed="false">0.08</button>
+<button type="button" data-choice="1" aria-pressed="false">0.92</button>
+<button type="button" data-choice="2" aria-pressed="false">1.08</button>
+<button type="button" data-choice="3" aria-pressed="false">0.8</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite">
+<div data-result="0" hidden>
+
+Correct. $8\%=0.08$, so the saving is $0.08\times60=4.80$ dollars.
+
+</div>
+<div data-result="1" hidden>
+
+0.92 gives the price you pay. Which part is the saving?
+
+</div>
+<div data-result="2" hidden>
+
+This increases the original price.
+
+</div>
+<div data-result="3" hidden>
+
+0.8 represents 80%. Divide 8 by 100.
+
+</div>
+</div>
+
+<button type="button" class="reset-check" hidden>Try again</button>

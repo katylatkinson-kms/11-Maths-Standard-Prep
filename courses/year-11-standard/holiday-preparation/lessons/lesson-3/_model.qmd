@@ -1,0 +1,40 @@
+## Build the equation from the costs
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+Two printers charge a setup fee plus a price per poster. A charges 10 dollars plus 2 per poster. B charges 4 dollars plus 3 per poster. When are the costs equal?
+
+::: {.fragment}
+
+Let $p$ count posters. The totals in dollars are $10+2p$ and $4+3p$. Equal costs give $10+2p=4+3p$.
+
+:::
+
+::: {.fragment}
+
+Subtract $2p$, then subtract 4. This gives $p=6$. Both quotes are 22 dollars.
+
+:::
+
+:::::
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+A printer charges 7 dollars plus 2 per poster. A job costs 25 dollars. How many posters?
+
+:::
+
+::: {.fragment}
+
+$7+2p=25$, so $2p=18$ and $p=9$. Check: $7+2(9)=25$.
+
+:::
+
+:::::
+::::::

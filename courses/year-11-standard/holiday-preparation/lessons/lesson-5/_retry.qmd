@@ -1,0 +1,19 @@
+## Try a new journey {.formula-inputs}
+
+At 72 km/h a vehicle travels for 0.75 s before braking. Its total stopping distance is 39 m. Find the distance travelled while braking.
+
+Try this on paper before selecting **Next**.
+
+::: {.fragment}
+
+$72\div3.6=20$ m/s.
+
+Speed $\mathbf{v}=\mathbf{20}$ m/s; time $\mathsf{t}=\mathsf{0.75}$ s.
+
+$d=\mathbf{v}\mathsf{t}$
+
+$d=\mathbf{(20)}\mathsf{(0.75)}=15$ m.
+
+Braking distance $=39-15=24$ m.
+
+:::

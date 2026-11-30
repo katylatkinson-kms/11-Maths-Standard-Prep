@@ -1,0 +1,9 @@
+## Check the Advanced textbook adaptation {#one-period-answers}
+
+**One-period answers** (multiplier, change, final amount): Q1(a) 1.12, +720, 6720;  (b) 0.92, −160, 1840.
+
+Q2(a) 1.17, +34 000, 234 000;  (c) 0.97, −426, 13 774.
+
+Q3: 1.10, +50 000, 550 000. Q4: 0.85, −45 000, 255 000.
+
+[Return to textbook practice](#/practice) · [Reflect on Unit 3](../units/percentages.qmd#reflection)

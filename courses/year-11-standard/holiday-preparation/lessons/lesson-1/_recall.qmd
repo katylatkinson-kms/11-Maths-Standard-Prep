@@ -1,0 +1,13 @@
+## Lesson 1 · Integer index laws
+
+We are learning to apply powers and roots.
+
+I can evaluate a formula containing a power.
+
+**Quick recall.** What are $3^2$, $2^3$ and $\sqrt{49}$?
+
+::: {.fragment}
+
+They are 9, 8 and 7. A square root undoes squaring for non-negative inputs.
+
+:::

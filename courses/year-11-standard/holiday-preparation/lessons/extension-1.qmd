@@ -1,0 +1,25 @@
+---
+pagetitle: "Optional extension 1 | Integer index laws"
+order: 1
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-1/_05-combine.qmd >}}
+
+{{< include lesson-1/_06-division.qmd >}}
+
+## Finish extension
+
+[Return to textbook practice](lesson-1.qmd#/practice)

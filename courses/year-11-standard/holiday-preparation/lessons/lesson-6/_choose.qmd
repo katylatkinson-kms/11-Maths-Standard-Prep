@@ -1,0 +1,37 @@
+## Choose the calculation
+
+A library has 150 new books. Of these, 24 are mysteries. What percentage are mysteries? Work on paper, then select an answer.
+
+<div class="index-check" role="group" aria-label="Choose your answer">
+
+<button type="button" data-choice="0" aria-pressed="false">3.6%</button>
+<button type="button" data-choice="1" aria-pressed="false">16%</button>
+<button type="button" data-choice="2" aria-pressed="false">24%</button>
+<button type="button" data-choice="3" aria-pressed="false">625%</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite">
+<div data-result="0" hidden>
+
+You found 15% of 24. Start by identifying the whole collection.
+
+</div>
+<div data-result="1" hidden>
+
+Correct. $\dfrac{24}{150}\times100=16\%$.
+
+</div>
+<div data-result="2" hidden>
+
+24 is a count. Divide it by the total before converting to a percentage.
+
+</div>
+<div data-result="3" hidden>
+
+The part belongs in the numerator. Fewer than half are mysteries.
+
+</div>
+</div>
+
+<button type="button" class="reset-check" hidden>Try again</button>

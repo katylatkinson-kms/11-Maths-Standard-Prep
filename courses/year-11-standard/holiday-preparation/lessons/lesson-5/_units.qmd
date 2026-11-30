@@ -1,0 +1,48 @@
+## Match the speed and time units {.formula-inputs}
+
+When time is in seconds and distance is in metres, write speed in metres per second.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+Convert 72 km/h to m/s.
+
+::: {.fragment}
+
+72 km in one hour means 72 000 m in 3600 s.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{72\,000}{3600}=20$ m/s. In general multiply by $\dfrac{1000}{3600}$, or divide by 3.6.
+
+:::
+
+:::::
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+Convert 36 km/h to m/s. How far does the cyclist travel in 0.8 s at this speed?
+
+:::
+
+::: {.fragment}
+
+$36\div3.6=10$ m/s.
+
+Speed $\mathbf{v}=\mathbf{10}$ m/s; time $\mathsf{t}=\mathsf{0.8}$ s.
+
+$d=\mathbf{v}\mathsf{t}$
+
+$d=\mathbf{(10)}\mathsf{(0.8)}=8$ m.
+
+:::
+
+:::::
+::::::

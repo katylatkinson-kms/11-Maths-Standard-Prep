@@ -4,11 +4,11 @@ PRODID:-//Year 11 Maths Standard//Holiday Study Plan//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:standard-202701-lesson-1@katylatkinson-kms.github.io
-SEQUENCE:1
-DTSTAMP:20261130T010000Z
+SEQUENCE:2
+DTSTAMP:20261130T063000Z
 DTSTART:20270112T210000Z
 DTEND:20270112T220000Z
-SUMMARY:Maths Standard lesson 1. Index laws with integer indices
+SUMMARY:Maths Standard lesson 1. Integer index laws
 DESCRIPTION:Work through the lesson on paper then complete and check your t
  extbook practice.
 URL:https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/courses/year
@@ -16,10 +16,10 @@ URL:https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/courses/year
 END:VEVENT
 BEGIN:VEVENT
 UID:standard-202701-lesson-2@katylatkinson-kms.github.io
-SEQUENCE:1
-DTSTAMP:20261130T010000Z
-DTSTART:20270117T210000Z
-DTEND:20270117T220000Z
+SEQUENCE:2
+DTSTAMP:20261130T063000Z
+DTSTART:20270114T210000Z
+DTEND:20270114T220000Z
 SUMMARY:Maths Standard lesson 2. Expanding brackets
 DESCRIPTION:Work through the lesson on paper then complete and check your t
  extbook practice.
@@ -28,10 +28,10 @@ URL:https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/courses/year
 END:VEVENT
 BEGIN:VEVENT
 UID:standard-202701-lesson-3@katylatkinson-kms.github.io
-SEQUENCE:1
-DTSTAMP:20261130T010000Z
-DTSTART:20270119T210000Z
-DTEND:20270119T220000Z
+SEQUENCE:2
+DTSTAMP:20261130T063000Z
+DTSTART:20270117T210000Z
+DTEND:20270117T220000Z
 SUMMARY:Maths Standard lesson 3. Linear equations with brackets
 DESCRIPTION:Work through the lesson on paper then complete and check your t
  extbook practice.
@@ -40,14 +40,50 @@ URL:https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/courses/year
 END:VEVENT
 BEGIN:VEVENT
 UID:standard-202701-lesson-4@katylatkinson-kms.github.io
-SEQUENCE:1
-DTSTAMP:20261130T010000Z
-DTSTART:20270124T210000Z
-DTEND:20270124T220000Z
+SEQUENCE:2
+DTSTAMP:20261130T063000Z
+DTSTART:20270118T210000Z
+DTEND:20270118T220000Z
 SUMMARY:Maths Standard lesson 4. Linear equations with fractions
 DESCRIPTION:Work through the lesson on paper then complete and check your t
  extbook practice.
 URL:https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/courses/year
  -11-standard/holiday-preparation/lessons/lesson-4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:standard-202701-lesson-5@katylatkinson-kms.github.io
+SEQUENCE:2
+DTSTAMP:20261130T063000Z
+DTSTART:20270119T210000Z
+DTEND:20270119T220000Z
+SUMMARY:Maths Standard lesson 5. Applying formulas
+DESCRIPTION:Work through the lesson on paper then complete and check your t
+ extbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/courses/year
+ -11-standard/holiday-preparation/lessons/lesson-5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:standard-202701-lesson-6@katylatkinson-kms.github.io
+SEQUENCE:2
+DTSTAMP:20261130T063000Z
+DTSTART:20270121T210000Z
+DTEND:20270121T220000Z
+SUMMARY:Maths Standard lesson 6. Using percentages
+DESCRIPTION:Work through the lesson on paper then complete and check your t
+ extbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/courses/year
+ -11-standard/holiday-preparation/lessons/lesson-6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:standard-202701-lesson-7@katylatkinson-kms.github.io
+SEQUENCE:2
+DTSTAMP:20261130T063000Z
+DTSTART:20270124T210000Z
+DTEND:20270124T220000Z
+SUMMARY:Maths Standard lesson 7. Applying percentages
+DESCRIPTION:Work through the lesson on paper then complete and check your t
+ extbook practice.
+URL:https://katylatkinson-kms.github.io/11-Maths-Standard-Prep/courses/year
+ -11-standard/holiday-preparation/lessons/lesson-7.html
 END:VEVENT
 END:VCALENDAR

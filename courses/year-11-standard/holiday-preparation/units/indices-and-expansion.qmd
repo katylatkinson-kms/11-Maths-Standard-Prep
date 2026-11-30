@@ -10,7 +10,7 @@ subtitle: "Unit 1 · Lessons 1–2"
 ::: {.unit-lesson}
 [1. Index laws with integer indices](../lessons/lesson-1.qmd)
 
-Use products, quotients and powers together. Write your answer with positive indices.
+Apply index laws, evaluate signed powers and recognise square roots.
 
 [Revisit first: Signed numbers and powers]{.prereq}
 :::
@@ -18,13 +18,13 @@ Use products, quotients and powers together. Write your answer with positive ind
 ::: {.unit-lesson}
 [2. Expanding brackets](../lessons/lesson-2.qmd)
 
-Use FOIL and recognise perfect squares and differences of two squares.
+Expand single brackets with signed multipliers and collect like terms.
 
 [Revisit first: powers and multiplying signed terms]{.prereq}
 :::
 
 {{< include _reflect.qmd >}}
 
-[Continue to Unit 2: Linear equations](linear-equations.qmd){.back-link}
+[Continue to Unit 2: Equations and formulas](linear-equations.qmd){.back-link}
 
 [Return to all units](/index.qmd){.back-link}

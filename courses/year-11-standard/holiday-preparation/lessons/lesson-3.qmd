@@ -31,6 +31,8 @@ format:
 
 {{< include lesson-3/_06b-substitution-practice.qmd >}}
 
-{{< include lesson-3/_07-readiness.qmd >}}
+{{< include lesson-3/_model.qmd >}}
+
+{{< include lesson-3/_hire.qmd >}}
 
 {{< include lesson-3/_08-practice.qmd >}}

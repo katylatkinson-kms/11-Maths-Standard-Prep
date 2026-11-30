@@ -1,0 +1,42 @@
+## Combine like bases
+
+Count the factors when the bases match. Assume the letters here are non-zero.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$a^3a^4$
+
+::: {.fragment}
+
+$a^{3+4}=a^7$ because the product contains seven factors of $a$.
+
+:::
+
+::: {.fragment}
+
+For division, cancel common factors: $\dfrac{a^7}{a^2}=a^5$.
+
+:::
+
+:::::
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+Simplify $\dfrac{x^4x^5}{x^3}$.
+
+:::
+
+::: {.fragment}
+
+$x^{4+5-3}=x^6$.
+
+:::
+
+:::::
+::::::

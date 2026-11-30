@@ -1,0 +1,37 @@
+## Find the sale price
+
+For the same bag, which multiplier gives the price after the 8% discount? Work on paper, then select an answer.
+
+<div class="index-check" role="group" aria-label="Choose your answer">
+
+<button type="button" data-choice="0" aria-pressed="false">0.08</button>
+<button type="button" data-choice="1" aria-pressed="false">0.92</button>
+<button type="button" data-choice="2" aria-pressed="false">1.08</button>
+<button type="button" data-choice="3" aria-pressed="false">0.8</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite">
+<div data-result="0" hidden>
+
+That gives the saving. What percentage of the original price do you still pay?
+
+</div>
+<div data-result="1" hidden>
+
+Correct. $100\%-8\%=92\%$. You pay $0.92\times60=55.20$ dollars.
+
+</div>
+<div data-result="2" hidden>
+
+The sale price must be below the original price.
+
+</div>
+<div data-result="3" hidden>
+
+0.8 means 80%. Subtract 8 from 100, then convert to a decimal.
+
+</div>
+</div>
+
+<button type="button" class="reset-check" hidden>Try again</button>

@@ -1,0 +1,40 @@
+## Substitute first, then solve
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+A triangle has area 30 cm² and base 12 cm. Find its height using $A=\dfrac{bh}{2}$.
+
+::: {.fragment}
+
+$30=\dfrac{12h}{2}$. Multiply both sides by 2.
+
+:::
+
+::: {.fragment}
+
+$60=12h$, so $h=5$ cm.
+
+:::
+
+:::::
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+A triangle has area 28 cm² and height 8 cm. Find its base.
+
+:::
+
+::: {.fragment}
+
+$28=\dfrac{8b}{2}$. Then $56=8b$, so $b=7$ cm.
+
+:::
+
+:::::
+::::::

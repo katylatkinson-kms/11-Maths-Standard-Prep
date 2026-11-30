@@ -1,0 +1,42 @@
+## Build the multiplier from 100%
+
+Start with one whole original amount. Add the increase or subtract the decrease.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+An 80-dollar jacket is discounted by 15%.
+
+::: {.fragment}
+
+Saving: $0.15\times80=12$ dollars.
+
+:::
+
+::: {.fragment}
+
+You pay $100\%-15\%=85\%$. Sale price: $0.85\times80=68$ dollars.
+
+:::
+
+:::::
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+A 48-dollar fee increases by 12.5%. Find the increase and the new fee.
+
+:::
+
+::: {.fragment}
+
+$0.125\times48=6$ dollars extra. The new fee is $112.5\%$ of the original: $1.125\times48=54$ dollars.
+
+:::
+
+:::::
+::::::

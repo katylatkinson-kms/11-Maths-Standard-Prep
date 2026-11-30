@@ -1,8 +1,8 @@
 ## Year 10 recap: expanding one bracket {#single-bracket}
 
-We are learning to expand brackets using FOIL and two identities.
+We are learning to expand single brackets and collect like terms.
 
-I can recognise a perfect square or a difference of two squares and choose a method to expand it.
+I can distribute a signed multiplier to every term and simplify.
 
 Recall: multiply the term outside the bracket by each term inside. Keep each sign with its term. Try the example on paper before selecting **Next**.
 

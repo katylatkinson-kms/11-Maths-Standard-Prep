@@ -1,0 +1,27 @@
+## Textbook practice {#practice .fraction-practice}
+
+CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
+
+:::: {.panel-tabset}
+
+### Standard textbook
+
+**20 min:** Ex 3I, pp. 228–229, Q3(e, j), Q4(a, d), then p. 231, Q6(b, e). Explain one power rule in words.
+
+### Advanced textbook
+
+**20 min:** Ex 3A, p. 184, Q2(a, d), Q3(a, d), Q4(a, d), Q5(a, d).
+
+::::
+
+**15 min:** For $t=-3,-1,2,4$, calculate $2t^2+1$ and $10-t^3$ on paper, then check by calculator. **5 min:** Correct errors.
+
+::: {.fragment}
+
+Answers in order: first rule 19, 3, 9, 33. Second rule 37, 11, 2, −54.
+
+:::
+
+[Optional worked examples](extension-1.qmd) · **Textbook extension.** Standard Ex 3J p. 236 Q7(d, f). Advanced Ex 3B p. 190 Q6(e, g).
+
+[Continue to Lesson 2](lesson-2.qmd) · [Return to program](/index.qmd)

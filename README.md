@@ -1,6 +1,6 @@
 # Year 11 Mathematics Standard holiday preparation
 
-Four independent lessons revise Year 10 algebra. Each lesson combines 15 to 20 minutes of examples, paper attempts and readiness checks with about 40 minutes of textbook practice.
+Seven independent lessons revise Year 10 algebra, formulas and percentages. Each lesson combines 15 to 20 minutes of examples, paper attempts and readiness checks with about 40 minutes of textbook practice.
 
 | Standard lesson | Focus | Original Advanced lesson |
 | --- | --- | --- |
@@ -8,13 +8,16 @@ Four independent lessons revise Year 10 algebra. Each lesson combines 15 to 20 m
 | 2 | Expanding brackets | 3 |
 | 3 | Linear equations with brackets | 10 |
 | 4 | Linear equations with fractions | 11 |
+| 5 | Applying formulas | New Standard lesson |
+| 6 | Using percentages | New Standard lesson |
+| 7 | Applying percentages | New Standard lesson |
 
-Students complete one reflection after each pair of lessons. The January 2027 calendar offers four morning sessions and an iCalendar download. Calendar ticks and reflections use browser storage specific to the Standard course. Each homework slide has a Standard and an Advanced textbook tab. Students complete the set for their edition of CambridgeMATHS NSW Year 10 (third edition, 2024).
+Students complete one reflection after each unit. The January 2027 calendar offers seven morning sessions and an iCalendar download. Calendar ticks and reflections use browser storage specific to the Standard course. Each homework slide has a Standard and an Advanced textbook tab. Students complete the set for their edition of CambridgeMATHS NSW Year 10 (third edition, 2024).
 
 ## Project structure
 
 - `index.qmd` contains the program instructions and unit links.
-- `study-calendar.qmd` and `assets/january-2027-study.ics` provide the same four study dates.
+- `study-calendar.qmd` and `assets/january-2027-study.ics` provide the same seven study dates.
 - `courses/year-11-standard/holiday-preparation/` contains the unit pages, reflection summary and lessons.
 - `assets/` contains the local styles, lesson controls and browser storage scripts.
 - `_quarto.yml` configures the website. `.quarto-version` pins the version used locally and by GitHub Actions.

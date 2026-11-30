@@ -1,0 +1,28 @@
+---
+pagetitle: "Optional extension 4 | Linear equations with fractions"
+order: 4
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-in-header:
+      - ../../../../assets/substitution-colours.html
+      - ../../../../assets/fraction-equations.html
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-4/_04-subtract-fraction.qmd >}}
+
+{{< include lesson-4/_06-readiness.qmd >}}
+
+## Finish extension
+
+[Return to textbook practice](lesson-4.qmd#/practice)

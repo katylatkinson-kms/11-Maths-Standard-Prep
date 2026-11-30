@@ -1,0 +1,31 @@
+---
+pagetitle: "Lesson 5 | Applying formulas"
+order: 5
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-5/_recall.qmd >}}
+
+{{< include lesson-5/_substitute.qmd >}}
+
+{{< include lesson-5/_units.qmd >}}
+
+{{< include lesson-5/_distance.qmd >}}
+
+{{< include lesson-5/_ready.qmd >}}
+
+{{< include lesson-5/_retry.qmd >}}
+
+{{< include lesson-5/_practice.qmd >}}

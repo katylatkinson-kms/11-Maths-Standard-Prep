@@ -1,0 +1,11 @@
+## Expand and collect
+
+Simplify $3(2x-5)-2(x+4)$. Check your result using $x=2$.
+
+Try this on paper before selecting **Next**.
+
+::: {.fragment}
+
+$6x-15-2x-8=4x-23$. At $x=2$, both expressions equal $-15$.
+
+:::

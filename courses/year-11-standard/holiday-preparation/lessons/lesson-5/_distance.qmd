@@ -1,0 +1,46 @@
+## Read the two distances {.formula-inputs}
+
+<div class="distance-strip" aria-label="From spotting a hazard to stopping"><span>Spot hazard → Reaction distance</span><span>Start braking → Braking distance → Stop</span></div>
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+A driver travels at 20 m/s for 1.5 s before braking, then travels 18 m while braking.
+
+::: {.fragment}
+
+Speed $\mathbf{v}=\mathbf{20}$ m/s; time $\mathsf{t}=\mathsf{1.5}$ s.
+
+$d=\mathbf{v}\mathsf{t}$
+
+$d=\mathbf{(20)}\mathsf{(1.5)}=30$ m.
+
+:::
+
+::: {.fragment}
+
+From noticing the hazard until stopping: $30+18=48$ m.
+
+:::
+
+:::::
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+A cyclist travels 8 m before braking and stops 5 m farther on. What is the total stopping distance?
+
+:::
+
+::: {.fragment}
+
+$8+5=13$ m. The 5 m measures only the second part.
+
+:::
+
+:::::
+::::::

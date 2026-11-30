@@ -1,0 +1,27 @@
+## Textbook practice {#practice .fraction-practice}
+
+CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
+
+:::: {.panel-tabset}
+
+### Standard textbook
+
+**25 min:** Ex 3C, p. 194, Q3(a, d, g), Q4(a, d, g); p. 195, Q5(a, d, o).
+
+### Advanced textbook
+
+**25 min:** Ex 5A, p. 365, Q1(a, d, g, k), Q2(a, b, c).
+
+::::
+
+**10 min:** Expand $4(2x-3)-3(x+1)$ and $5-2(3x-4)+x$. Check each at $x=-2$. **5 min:** Correct errors.
+
+::: {.fragment}
+
+Simplified forms: $5x-15$ and $13-5x$.
+
+:::
+
+[Optional worked examples](extension-2.qmd) · **Textbook extension.** Binomial products and identities: Standard Ex 3D pp. 200–201 Q5(d), Q6(a), Q7(e). Advanced Ex 5A p. 365 Q3(d), Q4(a, d).
+
+[Reflect on Unit 1](../units/indices-and-expansion.qmd#reflection) · [Return to program](/index.qmd)

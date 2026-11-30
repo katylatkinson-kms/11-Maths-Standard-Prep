@@ -6,7 +6,7 @@ aliases:
   - /courses/year-11-standard/holiday-preparation/index.html
 ---
 
-Work through four lessons in order. You’ll revise index laws and expanding brackets, then use algebra to solve linear equations. Have paper, a pen and your Year 10 Cambridge textbook ready.
+Work through seven lessons in order. You’ll revise index laws and expanding brackets, then solve equations, apply formulas and use percentages. Have paper, a pen and your Year 10 Cambridge textbook ready.
 
 1. **Work through the lesson (15–20 minutes).** Try each question on paper before revealing the working.
 2. **Practise (about 40 minutes).** Choose the Standard or Advanced set to match your Year 10 Cambridge textbook. Complete that set, check your answers and correct any errors.
@@ -17,7 +17,9 @@ Work through four lessons in order. You’ll revise index laws and expanding bra
 ::: {.program-grid}
 [[Unit 1 · Lessons 1–2]{.tile-meta} [aᵐ · aⁿ]{.tile-maths aria-hidden="true"} [Indices and expansion]{.tile-title}](courses/year-11-standard/holiday-preparation/units/indices-and-expansion.qmd){.unit-tile}
 
-[[Unit 2 · Lessons 3–4]{.tile-meta} [ax + b = c]{.tile-maths aria-hidden="true"} [Linear equations]{.tile-title}](courses/year-11-standard/holiday-preparation/units/linear-equations.qmd){.unit-tile}
+[[Unit 2 · Lessons 3–5]{.tile-meta} [ax + b = c]{.tile-maths aria-hidden="true"} [Equations and formulas]{.tile-title}](courses/year-11-standard/holiday-preparation/units/linear-equations.qmd){.unit-tile}
 
-[[Units 1–2]{.tile-meta} [My reflections]{.tile-title}](courses/year-11-standard/holiday-preparation/reflections.qmd){.unit-tile .reflections-tile}
+[[Unit 3 · Lessons 6–7]{.tile-meta} [100% − 8%]{.tile-maths aria-hidden="true"} [Percentages]{.tile-title}](courses/year-11-standard/holiday-preparation/units/percentages.qmd){.unit-tile}
+
+[[Units 1–3]{.tile-meta} [My reflections]{.tile-title}](courses/year-11-standard/holiday-preparation/reflections.qmd){.unit-tile .reflections-tile}
 :::

@@ -1,0 +1,13 @@
+## Lesson 7 · Applying percentages
+
+We are learning to apply percentage changes to amounts.
+
+I can choose a multiplier and explain which amount represents 100%.
+
+**Quick recall.** Find 15% of 100 dollars. How much remains after that discount?
+
+::: {.fragment}
+
+The discount is 15 dollars. $100-15=85$ dollars remains.
+
+:::

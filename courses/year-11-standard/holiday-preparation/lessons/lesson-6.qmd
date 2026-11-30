@@ -1,0 +1,31 @@
+---
+pagetitle: "Lesson 6 | Using percentages"
+order: 6
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-6/_recall.qmd >}}
+
+{{< include lesson-6/_of.qmd >}}
+
+{{< include lesson-6/_as.qmd >}}
+
+{{< include lesson-6/_choose.qmd >}}
+
+{{< include lesson-6/_ready.qmd >}}
+
+{{< include lesson-6/_retry.qmd >}}
+
+{{< include lesson-6/_practice.qmd >}}

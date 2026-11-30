@@ -1,0 +1,42 @@
+## Express a part as a percentage
+
+Put the part above the whole. Use matching units before dividing.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+What percentage of 80 students is 12 students?
+
+::: {.fragment}
+
+The whole group is 80, so the fraction is $\dfrac{12}{80}$.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{12}{80}\times100=15\%$.
+
+:::
+
+:::::
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+What percentage of 2 kg is 350 g?
+
+:::
+
+::: {.fragment}
+
+$2$ kg is 2000 g. $\dfrac{350}{2000}\times100=17.5\%$.
+
+:::
+
+:::::
+::::::

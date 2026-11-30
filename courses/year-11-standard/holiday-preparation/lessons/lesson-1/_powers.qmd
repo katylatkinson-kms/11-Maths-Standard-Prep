@@ -1,0 +1,42 @@
+## Powers of powers
+
+The outside index counts how many copies of the bracket you multiply.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+$(2x^3)^2$
+
+::: {.fragment}
+
+$(2x^3)(2x^3)=4x^6$.
+
+:::
+
+::: {.fragment}
+
+$a^0=1$ for $a\ne0$. Each step down one index divides by the base, so $2^{-1}=\dfrac12$.
+
+:::
+
+:::::
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+Evaluate $(3y^2)^2$ when $y=2$.
+
+:::
+
+::: {.fragment}
+
+$9y^4=9(16)=144$. Check directly: $(3\times4)^2=144$.
+
+:::
+
+:::::
+::::::

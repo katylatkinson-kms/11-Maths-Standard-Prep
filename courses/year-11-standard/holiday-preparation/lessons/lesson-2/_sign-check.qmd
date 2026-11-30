@@ -1,0 +1,37 @@
+## Check the signs
+
+Expand $-4(2-x)$. Work on paper, then select an answer.
+
+<div class="index-check" role="group" aria-label="Choose your answer">
+
+<button type="button" data-choice="0" aria-pressed="false">$-8-4x$</button>
+<button type="button" data-choice="1" aria-pressed="false">$-8+4x$</button>
+<button type="button" data-choice="2" aria-pressed="false">$-8-x$</button>
+<button type="button" data-choice="3" aria-pressed="false">$8-4x$</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite">
+<div data-result="0" hidden>
+
+Multiply the two negatives in the second product.
+
+</div>
+<div data-result="1" hidden>
+
+Correct. $(-4)(2)=-8$ and $(-4)(-x)=4x$.
+
+</div>
+<div data-result="2" hidden>
+
+Multiply the second term by the outside factor too.
+
+</div>
+<div data-result="3" hidden>
+
+Keep the negative multiplier attached to both products.
+
+</div>
+</div>
+
+<button type="button" class="reset-check" hidden>Try again</button>

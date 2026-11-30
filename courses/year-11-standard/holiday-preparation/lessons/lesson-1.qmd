@@ -16,18 +16,16 @@ format:
     transition: none
 ---
 
-{{< include lesson-1/_01-laws.qmd >}}
+{{< include lesson-1/_recall.qmd >}}
 
-{{< include lesson-1/_02-worked.qmd >}}
+{{< include lesson-1/_laws.qmd >}}
 
-{{< include lesson-1/_03-positive.qmd >}}
+{{< include lesson-1/_powers.qmd >}}
 
-{{< include lesson-1/_04-brackets.qmd >}}
+{{< include lesson-1/_signed.qmd >}}
 
-{{< include lesson-1/_05-combine.qmd >}}
+{{< include lesson-1/_ready.qmd >}}
 
-{{< include lesson-1/_06-division.qmd >}}
+{{< include lesson-1/_retry.qmd >}}
 
-{{< include lesson-1/_07-readiness.qmd >}}
-
-{{< include lesson-1/_08-practice.qmd >}}
+{{< include lesson-1/_practice.qmd >}}

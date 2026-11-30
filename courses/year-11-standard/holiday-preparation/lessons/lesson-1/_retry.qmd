@@ -1,0 +1,11 @@
+## Check independently
+
+Evaluate $18-2a^2$ for $a=-3$, then find the positive side length of a square of area 81 cm².
+
+Try this on paper before selecting **Next**.
+
+::: {.fragment}
+
+$18-2(-3)^2=18-18=0$. Side length $=\sqrt{81}=9$ cm.
+
+:::

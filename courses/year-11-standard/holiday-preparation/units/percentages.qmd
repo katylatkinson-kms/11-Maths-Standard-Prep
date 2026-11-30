@@ -1,0 +1,24 @@
+---
+title: "Percentages"
+subtitle: "Unit 3 · Lessons 6–7"
+---
+
+[All units](/index.qmd){.unit-back}
+
+## Lessons
+
+::: {.unit-lesson}
+[6. Using percentages](../lessons/lesson-6.qmd)
+
+Identify the whole, calculate a percentage of a quantity and express a part as a percentage.
+:::
+
+::: {.unit-lesson}
+[7. Applying percentages](../lessons/lesson-7.qmd)
+
+Choose a multiplier for a saving, a sale price or an increase. Compare successive changes.
+:::
+
+{{< include _reflect.qmd >}}
+
+[Return to all units](/index.qmd){.back-link}

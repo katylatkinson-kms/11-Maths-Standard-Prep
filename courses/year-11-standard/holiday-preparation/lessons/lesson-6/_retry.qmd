@@ -1,0 +1,11 @@
+## Try independently
+
+A group has 80 members. Of these, 14 cycle and 40% walk. What percentage cycle? How many walk?
+
+Try this on paper before selecting **Next**.
+
+::: {.fragment}
+
+$\dfrac{14}{80}\times100=17.5\%$ cycle. $0.4\times80=32$ members walk.
+
+:::

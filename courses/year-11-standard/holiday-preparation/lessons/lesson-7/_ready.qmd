@@ -1,0 +1,11 @@
+## Do the changes cancel?
+
+A 120-dollar jacket is discounted by 25%. Its sale price is then increased by 25%. Predict the final price and justify it.
+
+Try this on paper before selecting **Next**.
+
+::: {.fragment}
+
+$120(0.75)=90$ dollars, then $90(1.25)=112.50$ dollars. The decrease is 30 dollars and the increase is 22.50 dollars because the second change uses 90 dollars as its base.
+
+:::

@@ -1,39 +1,27 @@
 ## Textbook practice {#practice .fraction-practice}
 
-Choose your Year 10 CambridgeMATHS NSW textbook. Complete one 40-minute set.
+CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 
 :::: {.panel-tabset}
 
 ### Standard textbook
 
-Stage 5 Core and Standard Paths, third edition (2024).
-
-| Time | Core practice |
-|:--|:--|
-| 8 min | Ex 9B, p. 753, Q8(d, i) and p. 754, Q9(d, f). Solve and check Q8(i) by substitution. |
-| 11 min | Ex 9B, p. 757, Q15(a, c, d, f). Multiply both sides by the lowest common denominator. |
-| 14 min | Ex 3G, p. 217, Q6(g) and p. 218, Q8(b). Set the **whole expression** in Q6(g) equal to 2 and the one in Q8(b) equal to 4. Solve each equation. |
-| 7 min | Check Ex 9B on p. 893. For each adapted Ex 3G equation, substitute your solution back into the original fractions. Your totals should be 2 and 4 respectively. |
-
-**Optional after 40 minutes:** Ex 9B, p. 757, Q15(e). Verify your solution on both sides.
+**20 min:** Ex 9B p. 753 Q8(d, i), p. 754 Q9(d, f), p. 757 Q15(a, c).
 
 ### Advanced textbook
 
-Stage 5 Core and Advanced/Extension Paths, third edition (2024).
-
-| Time | Core practice |
-|:--|:--|
-| 8 min | **Exercise 1B, p. 14: Q3(d, l), Q4(b, h).** Clear single denominators and solve. |
-| 11 min | **Exercise 1D, p. 24: Q3(a, c, e, h).** Clear denominators on both sides. |
-| 14 min | **Exercise 1D, p. 24: Q4(a, c, e, f).** Solve equations involving added and subtracted fractions. |
-| 7 min | Check against the **answers on pp. 858 and 860**. Find the first incorrect line and redo any part you missed. |
-
-Include a full substitution check for **1B Q4(h)** and **1D Q4(f)**: show the original LHS and RHS, use brackets for replacements, then state whether $\mathrm{LHS}=\mathrm{RHS}$.
-
-**If you get stuck:** revisit slide 2 for missed multipliers, slide 3 for the LCD, or slide 4 for sign errors.
-
-**Optional extension:** Exercise 1D, p. 25, **Q7(a, b)** — apply the same method to three fractional terms.
+**20 min:** Ex 1B p. 14 Q3(d, l), Q4(b); Ex 1D p. 24 Q3(a, e), Q4(a).
 
 ::::
 
-[Finish Unit 2: reflect on linear equations](../units/linear-equations.qmd#reflection) · [Return to program](/index.qmd)
+**15 min:** Use $A=\dfrac{h(a+b)}2$. (a) Find $A$ for $h=5$, $a=8$, $b=12$. (b) Find $h$ for $A=72$, $a=7$, $b=9$. (c) Find $b$ for $A=54$, $h=6$, $a=5$. Lengths are in cm. **5 min:** Check your results and correct the first incorrect step. Select **Next** to compare.
+
+::: {.fragment}
+
+Substitute to check: 50 cm², 9 cm, 13 cm.
+
+:::
+
+[Optional worked examples](extension-4.qmd) · **Textbook extension.** Standard Ex 3G p. 217 Q6(g) and p. 218 Q8(b): set the whole expressions equal to 2 and 4 respectively and solve. Advanced Ex 1D p. 24 Q4(e, f).
+
+[Continue to Lesson 5](lesson-5.qmd) · [Return to program](/index.qmd)

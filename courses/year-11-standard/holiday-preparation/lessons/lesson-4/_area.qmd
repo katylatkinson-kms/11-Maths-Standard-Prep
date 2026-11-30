@@ -1,0 +1,11 @@
+## Find the missing height
+
+A trapezium has area 42 cm² and parallel sides of 5 cm and 9 cm. Use $A=\dfrac{h(a+b)}2$ to find its height.
+
+Try this on paper before selecting **Next**.
+
+::: {.fragment}
+
+$42=\dfrac{h(5+9)}2=7h$, so $h=6$ cm. Substitution gives $\dfrac{6(14)}2=42$ cm².
+
+:::

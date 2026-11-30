@@ -1,0 +1,37 @@
+## Find the increased price
+
+Start again at 60 dollars. Which multiplier gives the price after an 8% increase? Work on paper, then select an answer.
+
+<div class="index-check" role="group" aria-label="Choose your answer">
+
+<button type="button" data-choice="0" aria-pressed="false">0.08</button>
+<button type="button" data-choice="1" aria-pressed="false">0.92</button>
+<button type="button" data-choice="2" aria-pressed="false">1.08</button>
+<button type="button" data-choice="3" aria-pressed="false">0.8</button>
+
+</div>
+
+<div class="check-feedback" aria-live="polite">
+<div data-result="0" hidden>
+
+Include the original 100% as well as the extra 8%.
+
+</div>
+<div data-result="1" hidden>
+
+This reduces the price by 8%.
+
+</div>
+<div data-result="2" hidden>
+
+Correct. $100\%+8\%=108\%$. The price is $1.08\times60=64.80$ dollars.
+
+</div>
+<div data-result="3" hidden>
+
+The multiplier must exceed one for an increase.
+
+</div>
+</div>
+
+<button type="button" class="reset-check" hidden>Try again</button>

@@ -1,0 +1,42 @@
+## Find a percentage of a quantity
+
+Identify the whole. Multiply it by the percentage written as a decimal.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+Find 15% of 80 students.
+
+::: {.fragment}
+
+$80$ students represents 100%.
+
+:::
+
+::: {.fragment}
+
+$0.15\times80=12$ students.
+
+:::
+
+:::::
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+Find 12.5% of 64 L.
+
+:::
+
+::: {.fragment}
+
+$0.125\times64=8$ L. Check: 12.5% is one eighth.
+
+:::
+
+:::::
+::::::

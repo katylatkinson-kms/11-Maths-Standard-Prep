@@ -1,0 +1,13 @@
+## Lesson 6 · Using percentages
+
+We are learning to find percentages of quantities and express one quantity as a percentage of another.
+
+I can identify the whole and choose the correct operation.
+
+**Quick recall.** Write 15% and 5% as decimals.
+
+::: {.fragment}
+
+$15\div100=0.15$ and $5\div100=0.05$. The whole is 100%, or 1.
+
+:::

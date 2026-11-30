@@ -57,3 +57,10 @@
 .reveal .solution-columns { display: grid; grid-template-columns: .85fr 1.15fr; gap: 2em; align-items: start; }
 .reveal .solution-columns table { width: 100%; font-size: .92em; margin: .25em 0; }
 .reveal .solution-columns td, .reveal .solution-columns th { padding-block: .1em; }
+
+.distance-strip { display: flex; margin: .4em 0; }
+.distance-strip span { flex: 1; padding: .35em .6em; background: #d9eee9; border-bottom: 4px solid #17636a; font-size: .77em; }
+.distance-strip span + span { background: #fff0ce; border-color: #966800; }
+
+.formula-inputs math [mathvariant="bold"] { color: #0057a8; }
+.formula-inputs math [mathvariant="sans-serif"] { color: #82346e; }

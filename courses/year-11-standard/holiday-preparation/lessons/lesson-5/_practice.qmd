@@ -1,0 +1,25 @@
+## Textbook practice {#practice .fraction-practice}
+
+CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
+
+:::: {.panel-tabset}
+
+### Standard textbook
+
+**30 min:** Ex 9D pp. 765–767 Q2(a–e), Q3(a, c), Q4(b, d), Q10(a, b), Q11(a, b).
+
+### Advanced textbook
+
+**30 min:** Ex 1A p. 9 Q6(a–d); Ex 4G p. 299 Q2(a, c, e), Q3(a, b); Comparing speeds p. 53 Q2(a)(i–ii).
+
+::::
+
+**5 min:** An object travels at 18 km/h for 4 s, then another 7 m. Find each distance and the total. **5 min:** Check units and correct errors.
+
+::: {.fragment}
+
+First distance: 5 m/s × 4 s = 20 m. Total: 27 m.
+
+:::
+
+[Reflect on Unit 2](../units/linear-equations.qmd#reflection) · [Return to program](/index.qmd)

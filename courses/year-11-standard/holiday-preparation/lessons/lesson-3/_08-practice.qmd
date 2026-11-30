@@ -1,35 +1,25 @@
-## Textbook practice {#practice}
+## Textbook practice {#practice .fraction-practice}
 
-Choose your Year 10 CambridgeMATHS NSW textbook. Complete one 40-minute set.
+CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
 
 :::: {.panel-tabset}
 
 ### Standard textbook
 
-Stage 5 Core and Standard Paths, third edition (2024).
-
-| Time | Core practice |
-|:--|:--|
-| 10 min | Ex 9B, p. 751, Q4(c, f, i, l). Expand first and check each solution by substitution. |
-| 21 min | Ex 9B, p. 752, Q5(a, d, g), Q6(a, c, g). Then p. 754, Q11(b): solve algebraically and use substitution to check. |
-| 4 min | Return to Q4(f). This time divide both sides first. Which method takes fewer steps, and why? |
-| 5 min | Check on p. 893. Find the first incorrect line and redo any part you missed. |
-
-**If you get stuck:** revisit “Subtracting a bracket” for sign errors or “Two valid ways to start” for method choice.
+**23 min:** Ex 9B p. 751 Q4(c, f, i), p. 752 Q5(a, d), Q6(a, c).
 
 ### Advanced textbook
 
-Stage 5 Core and Advanced/Extension Paths, third edition (2024).
-
-| Time | Core practice |
-|:--|:--|
-| 10 min | **Exercise 1B, p. 13: Q2(c, d, e, f).** Solve and check each answer by substitution. |
-| 21 min | **Exercise 1B, p. 13: Q2(g, i, j, k, l, m, n, o).** Show each step and check in the original equation. |
-| 4 min | **Exercise 1B, p. 15: Q13(a, b).** Solve both ways, choose a method and explain your preference. |
-| 5 min | Check against the **answers on p. 858**. Find the first incorrect line and redo any part you missed. |
-
-**If you get stuck:** revisit “Subtracting a bracket” for sign errors, “Two valid ways to start” for method choice, or “Check in the original equation” for substitution.
+**23 min:** Ex 1B p. 13 Q2(c, f, g, j, m), p. 15 Q13(a).
 
 ::::
+
+**12 min:** Write and solve each equation. A trip costs 8 dollars plus 3 dollars per km. How far can you travel for 35 dollars? At what distance does this fare equal 2 dollars plus 5 dollars per km? **5 min:** Check both costs.
+
+::: {.fragment}
+
+Answers: 9 km and 3 km (both fares 17 dollars).
+
+:::
 
 [Continue to Lesson 4](lesson-4.qmd) · [Return to program](/index.qmd)

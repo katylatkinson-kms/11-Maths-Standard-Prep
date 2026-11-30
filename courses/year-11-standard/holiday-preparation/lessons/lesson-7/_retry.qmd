@@ -1,0 +1,11 @@
+## Read a multiplier backwards
+
+A shop multiplies a price by 0.975. Is this an increase or decrease? By what percentage?
+
+Try this on paper before selecting **Next**.
+
+::: {.fragment}
+
+The new price is 97.5% of the original. $100\%-97.5\%=2.5\%$, so this is a decrease of 2.5%.
+
+:::

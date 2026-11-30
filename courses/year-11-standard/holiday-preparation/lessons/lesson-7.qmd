@@ -1,0 +1,37 @@
+---
+pagetitle: "Lesson 7 | Applying percentages"
+order: 7
+format:
+  revealjs:
+    html-math-method: mathml
+    css: ../../../../assets/lesson.css
+    include-after-body: ../../../../assets/lesson-controls.html
+    controls: false
+    progress: false
+    touch: false
+    keyboard: false
+    overview: false
+    menu: false
+    slide-number: false
+    transition: none
+---
+
+{{< include lesson-7/_recall.qmd >}}
+
+{{< include lesson-7/_multiplier.qmd >}}
+
+{{< include lesson-7/_saving.qmd >}}
+
+{{< include lesson-7/_discount.qmd >}}
+
+{{< include lesson-7/_increase.qmd >}}
+
+{{< include lesson-7/_change.qmd >}}
+
+{{< include lesson-7/_ready.qmd >}}
+
+{{< include lesson-7/_retry.qmd >}}
+
+{{< include lesson-7/_practice.qmd >}}
+
+{{< include lesson-7/_answers.qmd >}}

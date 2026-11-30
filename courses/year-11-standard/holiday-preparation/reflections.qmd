@@ -4,7 +4,7 @@ title: "My reflections"
 
 [All units](/index.qmd){.unit-back}
 
-Review your responses from both units. Your answers stay in this browser on this device.
+Review your responses from all three units. Your answers stay in this browser on this device.
 
 ::: {.reflection-summary}
 ## Unit 1 · Indices and expansion
@@ -13,9 +13,15 @@ Review your responses from both units. Your answers stay in this browser on this
 :::
 
 ::: {.reflection-summary}
-## Unit 2 · Linear equations
+## Unit 2 · Equations and formulas
 
 [Open reflection](units/linear-equations.qmd#reflection){.reflection-link}
+:::
+
+::: {.reflection-summary}
+## Unit 3 · Percentages
+
+[Open reflection](units/percentages.qmd#reflection){.reflection-link}
 :::
 
 <script defer src="../../../assets/reflection.js"></script>

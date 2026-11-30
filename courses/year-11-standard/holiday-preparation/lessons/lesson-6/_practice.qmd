@@ -1,0 +1,25 @@
+## Textbook practice {#practice .fraction-practice}
+
+CambridgeMATHS NSW Year 10, third edition (2024). Choose the tab for your book.
+
+:::: {.panel-tabset}
+
+### Standard textbook
+
+**25 min:** Ex 1A pp. 6–9 Q3(b, d, f), Q5(a, d), Q7(a–c), Q8(d–f), Q9–12.
+
+### Advanced textbook
+
+**25 min:** Ex 9C pp. 701–703 Q1(b), Q2(b), Q5(a), Q7(b). Identify the whole for each comparison.
+
+::::
+
+**10 min:** Find 8% of 250 g, 7.5% of 80 L and 35% of 240 students. Express 45 cm as a percentage of 1.5 m. **5 min:** Check your results and correct the first incorrect step. Select **Next** to compare.
+
+::: {.fragment}
+
+Check: 20 g, 6 L, 84 students and 30%. Redo one using a different method.
+
+:::
+
+[Continue to Lesson 7](lesson-7.qmd) · [Return to program](/index.qmd)

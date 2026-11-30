@@ -1,0 +1,42 @@
+## Which amount is 100%?
+
+Divide the size of the change by the starting amount.
+
+:::::: {.example-pair}
+::::: {.model}
+
+<h3>Worked example</h3>
+
+A price drops from 80 to 64 dollars.
+
+::: {.fragment}
+
+The decrease is $80-64=16$ dollars.
+
+:::
+
+::: {.fragment}
+
+$\dfrac{16}{80}\times100=20\%$ decrease.
+
+:::
+
+:::::
+::::: {.paper}
+
+::: {.fragment}
+
+<h3>Your turn</h3>
+
+The price then rises from 64 to 80 dollars. Find the percentage increase.
+
+:::
+
+::: {.fragment}
+
+The increase is still 16 dollars. The new starting price is 64 dollars, so $\dfrac{16}{64}\times100=25\%$.
+
+:::
+
+:::::
+::::::
