@@ -5,7 +5,7 @@ page-layout: full
 
 [Back to holiday program](index.qmd)
 
-Plan for four one-hour sessions on 4, 6, 14 and 15 January, from 8 to 9 am Sydney time. Select a lesson to open it. Tick the box beside the date when you finish.
+Plan for four one-hour sessions on 13, 18, 20 and 25 January, from 8 to 9 am Sydney time. Select a lesson to open it. Tick the box beside the date when you finish.
 
 [Download the January calendar (.ics)](assets/january-2027-study.ics){download="january-2027-study.ics"}
 
@@ -26,11 +26,9 @@ Plan for four one-hour sessions on 4, 6, 14 and 15 January, from 8 to 9 am Sydne
 <td><time datetime="2027-01-03">3</time></td>
 </tr>
 <tr>
-<td><div class="study-date"><time datetime="2027-01-04">4</time><label title="Mark lesson 1 complete"><input type="checkbox" data-study-day="1" aria-label="Lesson 1 complete"></label></div>
-<a href="courses/year-11-standard/holiday-preparation/lessons/lesson-1.html" aria-label="Lesson 1. Index laws with integer indices"><span>Lesson 1</span>Integer indices</a></td>
+<td><time datetime="2027-01-04">4</time></td>
 <td><time datetime="2027-01-05">5</time></td>
-<td><div class="study-date"><time datetime="2027-01-06">6</time><label title="Mark lesson 2 complete"><input type="checkbox" data-study-day="2" aria-label="Lesson 2 complete"></label></div>
-<a href="courses/year-11-standard/holiday-preparation/lessons/lesson-2.html" aria-label="Lesson 2. Expanding brackets"><span>Lesson 2</span>Expanding brackets</a></td>
+<td><time datetime="2027-01-06">6</time></td>
 <td><time datetime="2027-01-07">7</time></td>
 <td><time datetime="2027-01-08">8</time></td>
 <td><time datetime="2027-01-09">9</time></td>
@@ -39,25 +37,27 @@ Plan for four one-hour sessions on 4, 6, 14 and 15 January, from 8 to 9 am Sydne
 <tr>
 <td><time datetime="2027-01-11">11</time></td>
 <td><time datetime="2027-01-12">12</time></td>
-<td><time datetime="2027-01-13">13</time></td>
-<td><div class="study-date"><time datetime="2027-01-14">14</time><label title="Mark lesson 3 complete"><input type="checkbox" data-study-day="3" aria-label="Lesson 3 complete"></label></div>
-<a href="courses/year-11-standard/holiday-preparation/lessons/lesson-3.html" aria-label="Lesson 3. Linear equations with brackets"><span>Lesson 3</span>Linear equations with brackets</a></td>
-<td><div class="study-date"><time datetime="2027-01-15">15</time><label title="Mark lesson 4 complete"><input type="checkbox" data-study-day="4" aria-label="Lesson 4 complete"></label></div>
-<a href="courses/year-11-standard/holiday-preparation/lessons/lesson-4.html" aria-label="Lesson 4. Linear equations with fractions"><span>Lesson 4</span>Linear equations with fractions</a></td>
+<td><div class="study-date"><time datetime="2027-01-13">13</time><label title="Mark lesson 1 complete"><input type="checkbox" data-study-day="1" aria-label="Lesson 1 complete"></label></div>
+<a href="courses/year-11-standard/holiday-preparation/lessons/lesson-1.html" aria-label="Lesson 1. Index laws with integer indices"><span>Lesson 1</span>Integer indices</a></td>
+<td><time datetime="2027-01-14">14</time></td>
+<td><time datetime="2027-01-15">15</time></td>
 <td><time datetime="2027-01-16">16</time></td>
 <td><time datetime="2027-01-17">17</time></td>
 </tr>
 <tr>
-<td><time datetime="2027-01-18">18</time></td>
+<td><div class="study-date"><time datetime="2027-01-18">18</time><label title="Mark lesson 2 complete"><input type="checkbox" data-study-day="2" aria-label="Lesson 2 complete"></label></div>
+<a href="courses/year-11-standard/holiday-preparation/lessons/lesson-2.html" aria-label="Lesson 2. Expanding brackets"><span>Lesson 2</span>Expanding brackets</a></td>
 <td><time datetime="2027-01-19">19</time></td>
-<td><time datetime="2027-01-20">20</time></td>
+<td><div class="study-date"><time datetime="2027-01-20">20</time><label title="Mark lesson 3 complete"><input type="checkbox" data-study-day="3" aria-label="Lesson 3 complete"></label></div>
+<a href="courses/year-11-standard/holiday-preparation/lessons/lesson-3.html" aria-label="Lesson 3. Linear equations with brackets"><span>Lesson 3</span>Linear equations with brackets</a></td>
 <td><time datetime="2027-01-21">21</time></td>
 <td><time datetime="2027-01-22">22</time></td>
 <td><time datetime="2027-01-23">23</time></td>
 <td><time datetime="2027-01-24">24</time></td>
 </tr>
 <tr>
-<td><time datetime="2027-01-25">25</time></td>
+<td><div class="study-date"><time datetime="2027-01-25">25</time><label title="Mark lesson 4 complete"><input type="checkbox" data-study-day="4" aria-label="Lesson 4 complete"></label></div>
+<a href="courses/year-11-standard/holiday-preparation/lessons/lesson-4.html" aria-label="Lesson 4. Linear equations with fractions"><span>Lesson 4</span>Linear equations with fractions</a></td>
 <td><time datetime="2027-01-26">26</time></td>
 <td><time datetime="2027-01-27">27</time></td>
 <td><time datetime="2027-01-28">28</time></td>
