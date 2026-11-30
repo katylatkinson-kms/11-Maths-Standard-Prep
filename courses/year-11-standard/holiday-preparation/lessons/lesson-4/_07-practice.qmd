@@ -1,6 +1,25 @@
 ## Textbook practice {#practice .fraction-practice}
 
-CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024).
+Choose your Year 10 CambridgeMATHS NSW textbook. Complete one 40-minute set.
+
+:::: {.panel-tabset}
+
+### Standard textbook
+
+Stage 5 Core and Standard Paths, third edition (2024).
+
+| Time | Core practice |
+|:--|:--|
+| 8 min | Ex 9B, p. 753, Q8(d, i) and p. 754, Q9(d, f). Solve and check Q8(i) by substitution. |
+| 11 min | Ex 9B, p. 757, Q15(a, c, d, f). Multiply both sides by the lowest common denominator. |
+| 14 min | Ex 3G, p. 217, Q6(g) and p. 218, Q8(b). Set the **whole expression** in Q6(g) equal to 2 and the one in Q8(b) equal to 4. Solve each equation. |
+| 7 min | Check Ex 9B on p. 893. For each adapted Ex 3G equation, substitute your solution back into the original fractions. Your totals should be 2 and 4 respectively. |
+
+**Optional after 40 minutes:** Ex 9B, p. 757, Q15(e). Verify your solution on both sides.
+
+### Advanced textbook
+
+Stage 5 Core and Advanced/Extension Paths, third edition (2024).
 
 | Time | Core practice |
 |:--|:--|
@@ -14,5 +33,7 @@ Include a full substitution check for **1B Q4(h)** and **1D Q4(f)**: show the or
 **If you get stuck:** revisit slide 2 for missed multipliers, slide 3 for the LCD, or slide 4 for sign errors.
 
 **Optional extension:** Exercise 1D, p. 25, **Q7(a, b)** — apply the same method to three fractional terms.
+
+::::
 
 [Finish Unit 2: reflect on linear equations](../units/linear-equations.qmd#reflection) · [Return to program](/index.qmd)

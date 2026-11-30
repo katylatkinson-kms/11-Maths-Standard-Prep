@@ -1,6 +1,25 @@
 ## Textbook practice {#practice}
 
-CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024).
+Choose your Year 10 CambridgeMATHS NSW textbook. Complete one 40-minute set.
+
+:::: {.panel-tabset}
+
+### Standard textbook
+
+Stage 5 Core and Standard Paths, third edition (2024).
+
+| Time | Core practice |
+|:--|:--|
+| 6 min | Ex 3I, pp. 228–229, Q3(e, j), Q4(a, d). Then p. 231, Q6(b, e). |
+| 8 min | Ex 3J, p. 234, Q3(e, k) and p. 235, Q4(d, i). Explain why the 3 in Q3(e) stays in the numerator. |
+| 21 min | Ex 3J, p. 236, Q6(a, c, d), Q7(d, f, g, i). Show each step and finish with positive indices. |
+| 5 min | Check on p. 833. Redo any missed parts from a blank line. |
+
+**Optional after 40 minutes:** Ex 3J, p. 236, Q7(h) and Ex 3I, p. 231, Q8(f).
+
+### Advanced textbook
+
+Stage 5 Core and Advanced/Extension Paths, third edition (2024).
 
 | Time | Core practice |
 |:--|:--|
@@ -10,5 +29,7 @@ CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third editi
 | 5 min | Check your answers on pp. 887–888 and redo any part you missed. |
 
 **Optional after the 40 minutes:** Exercise 3B, p. 190, Q6(f), (h).
+
+::::
 
 [Continue to Lesson 2](lesson-2.qmd) · [Return to program](/index.qmd)

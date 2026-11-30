@@ -1,13 +1,33 @@
 ## Textbook practice {#practice}
 
-CambridgeMATHS NSW Year 10, Stage 5 Core & Advanced/Extension Paths, third edition (2024). **Exercise 5A.**
+Choose your Year 10 CambridgeMATHS NSW textbook. Complete one 40-minute set.
+
+:::: {.panel-tabset}
+
+### Standard textbook
+
+Stage 5 Core and Standard Paths, third edition (2024).
 
 | Time | Core practice |
+|:--|:--|
+| 5 min | Ex 3D, p. 199, Q4(g, k). Then Ex 3C, p. 195, Q5(o). Keep each sign with its multiplier. |
+| 8 min | Ex 3D, p. 200, Q5(d, h), Q6(a, d) and p. 201, Q7(e). Name the identities in Q6 and Q7. |
+| 12 min | Mix the methods. Ex 3D, Q5(m), Q6(g), Q7(g), Q6(i), Q5(l), in that order (pp. 200–201). |
+| 10 min | Ex 3D, p. 200, Q5(a, b). Expand both products and add your results. On p. 202, correct the error in Q11(a). |
+| 5 min | Check Ex 3C on pp. 829–830 and Ex 3D on p. 830. Check your sum by collecting like terms again. |
+
+### Advanced textbook
+
+Stage 5 Core and Advanced/Extension Paths, third edition (2024).
+
+| Time | Exercise 5A |
 |:--|:--|
 | 5 min | p. 365. Q1(g, k), Q2(c). Expand each bracket, keeping the sign with its multiplier. |
 | 8 min | p. 365. Q3(d, h), Q4(a, d, i). For Q4, write the identity you recognise before expanding. |
 | 12 min | p. 366. Q5(d, m, g, o, c). Work in this order. Choose your own method for each part. |
 | 10 min | p. 366, Q8(a). Expand both products and simplify. Then do p. 367, Q11(a). Identify the error and correct the working. |
 | 5 min | Check your answers on p. 906. Redo a missed part from a blank line. If all are correct, verify Q5(o) using FOIL. |
+
+::::
 
 [Unit reflection](../units/indices-and-expansion.qmd#reflection) · [Return to program](/index.qmd)

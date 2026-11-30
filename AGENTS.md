@@ -30,7 +30,7 @@ Maintain four lessons in two units for students entering Year 11 Mathematics Sta
 
 Lessons 1 and 2 form the indices and expansion unit. Lessons 3 and 4 form the linear equations unit. Keep the homepage, lesson links, study calendar, calendar download and reflections consistent with this sequence. The calendar and reflections use browser storage specific to this course.
 
-The four lessons retain their original CambridgeMATHS NSW Year 10 textbook practice. Change homework only when requested. Verify any new references against the supplied textbook and any syllabus claims against the applicable syllabus.
+Each lesson offers equivalent practice from the CambridgeMATHS NSW Year 10 Standard and Advanced textbooks. Students complete one set for their edition. Change homework only when requested. Verify any new references against the supplied textbook and any syllabus claims against the applicable syllabus.
 
 ## Work in two stages
 

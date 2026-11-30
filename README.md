@@ -9,7 +9,7 @@ Four independent lessons revise Year 10 algebra. Each lesson combines 15 to 20 m
 | 3 | Linear equations with brackets | 10 |
 | 4 | Linear equations with fractions | 11 |
 
-Students complete one reflection after each pair of lessons. The January 2027 calendar offers four morning sessions and an iCalendar download. Calendar ticks and reflections use browser storage specific to the Standard course. The textbook allocations are carried over from the original lessons.
+Students complete one reflection after each pair of lessons. The January 2027 calendar offers four morning sessions and an iCalendar download. Calendar ticks and reflections use browser storage specific to the Standard course. Each homework slide has a Standard and an Advanced textbook tab. Students complete the set for their edition of CambridgeMATHS NSW Year 10 (third edition, 2024).
 
 ## Project structure
 

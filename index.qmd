@@ -9,7 +9,7 @@ aliases:
 Work through four lessons in order. You’ll revise index laws and expanding brackets, then use algebra to solve linear equations. Have paper, a pen and your Year 10 Cambridge textbook ready.
 
 1. **Work through the lesson (15–20 minutes).** Try each question on paper before revealing the working.
-2. **Practise (about 40 minutes).** Complete the selected textbook questions, check your answers and correct any errors.
+2. **Practise (about 40 minutes).** Choose the Standard or Advanced set to match your Year 10 Cambridge textbook. Complete that set, check your answers and correct any errors.
 3. **Reflect at the end of each unit.** Record what you can do independently and what you’ll practise next. If a step is still difficult, write down a question to ask your teacher.
 
 [View the January study calendar](study-calendar.qmd){#study-calendar}
