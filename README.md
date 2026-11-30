@@ -33,7 +33,7 @@ Install Quarto 1.11.9, the version in `.quarto-version`. From the repository roo
 
 1. Open Settings → Pages. Set Source to GitHub Actions.
 2. Commit the approved source to `main`. Pushes and pull requests run the build check.
-3. When publication is requested, open Actions → Publish Quarto lessons → Run workflow. Select `main`.
+3. When publication is requested, open Actions → Build and publish Quarto → Run workflow. Select `main`.
 4. Wait for the deployment job to finish. GitHub displays the live address in the deployment.
 
 The workflow reads the pinned Quarto version, renders the project, uploads `_site/` and deploys only on a manual run from `main`.
